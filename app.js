@@ -24,6 +24,9 @@
   let state = loadState();
   let availableVoices = [];
   let newsData = null;
+  let lastNewsFetchAt = 0;
+  let lastNewsFetchDay = "";
+  let isLoadingNews = false;
   let activeNewsCat = "all";
   let showBookmarksOnly = false;
   let activeDojoCat = "all";
@@ -1122,25 +1125,88 @@
   }
 
   // ===== 毎朝ニュースタブ =====
-  async function loadNews(forceToast = false) {
+  function buildNewsFetchUrls() {
+    const bust = `t=${Date.now()}`;
+    const urls = [];
+    const host = (location.hostname || "").toLowerCase();
+    // GitHub Pages 上ではリポジトリ直結（raw.githubusercontent.com）を優先し、
+    // Pages の再デプロイを待たず毎朝の更新を即反映させる
+    if (host.endsWith(".github.io")) {
+      const owner = host.slice(0, -".github.io".length);
+      const repo = (location.pathname.split("/").filter(Boolean)[0] || "").trim();
+      if (owner && repo) {
+        urls.push(`https://raw.githubusercontent.com/${owner}/${repo}/main/news.json?${bust}`);
+      }
+    }
+    urls.push(`./news.json?${bust}`);
+    return urls;
+  }
+
+  async function fetchLatestNewsJson() {
+    const urls = buildNewsFetchUrls();
+    let lastErr = null;
+    for (const url of urls) {
+      try {
+        const res = await fetch(url, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        if (data && Array.isArray(data.items) && data.items.length > 0) {
+          return data;
+        }
+        throw new Error("empty news items");
+      } catch (err) {
+        lastErr = err;
+        console.warn("ニュース取得フォールバック:", url, err);
+      }
+    }
+    throw lastErr || new Error("ニュース取得に失敗しました");
+  }
+
+  async function loadNews(forceToast = false, silent = false) {
+    if (isLoadingNews) return;
+    isLoadingNews = true;
     const listEl = $("newsList");
-    listEl.innerHTML = `<div class="card"><p class="muted">最新ニュースを読み込み中...</p></div>`;
+    if (!silent || !newsData) {
+      listEl.innerHTML = `<div class="card"><p class="muted">最新ニュースを読み込み中...</p></div>`;
+    }
     try {
-      const res = await fetch(`./news.json?t=${Date.now()}`, { cache: "no-store" });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      newsData = await res.json();
-      $("newsUpdatedAt").textContent = `最終更新：${newsData.updatedAt || "不明"}（全${(newsData.items || []).length}件／毎朝6:30自動更新設定）`;
+      const prevUpdated = newsData ? newsData.updatedAt : "";
+      const fresh = await fetchLatestNewsJson();
+      newsData = fresh;
+      lastNewsFetchAt = Date.now();
+      lastNewsFetchDay = todayKey();
+      $("newsUpdatedAt").textContent = `最終更新：${newsData.updatedAt || "不明"}（全${(newsData.items || []).length}件／毎朝自動更新）`;
       renderNewsCategories();
       renderNewsList();
-      if (forceToast) showToast("最新ニュースを再読み込みしました！");
+      if (forceToast) {
+        showToast("最新ニュースを再読み込みしました！");
+      } else if (silent && prevUpdated && newsData.updatedAt && prevUpdated !== newsData.updatedAt) {
+        showToast("📰 最新ニュースに自動更新しました！");
+      }
     } catch (err) {
       console.warn("news.json 読込失敗:", err);
-      $("newsUpdatedAt").textContent = "ニュースファイル未読み込み（ローカルファイル直開きまたは未取得）";
-      listEl.innerHTML = `
-        <div class="card">
-          <h3>📰 ニュースを読み込めませんでした</h3>
-          <p class="muted">PCでは <code>start_app.bat</code> から起動するか、GitHub Pages（HTTPS）で開くと毎朝の最新ニュースが自動表示されます。</p>
-        </div>`;
+      if (!silent || !newsData) {
+        $("newsUpdatedAt").textContent = "ニュースファイル未読み込み（ローカルファイル直開きまたは未取得）";
+        listEl.innerHTML = `
+          <div class="card">
+            <h3>📰 ニュースを読み込めませんでした</h3>
+            <p class="muted">PCでは <code>start_app.bat</code> から起動するか、GitHub Pages（HTTPS）で開くと毎朝の最新ニュースが自動表示されます。</p>
+          </div>`;
+      }
+    } finally {
+      isLoadingNews = false;
+    }
+  }
+
+  function maybeAutoRefreshNews() {
+    const now = Date.now();
+    const dayChanged = lastNewsFetchDay && lastNewsFetchDay !== todayKey();
+    const stale = !lastNewsFetchAt || (now - lastNewsFetchAt) >= 30 * 60 * 1000;
+    if (dayChanged) {
+      renderToday();
+    }
+    if (dayChanged || stale) {
+      loadNews(false, true);
     }
   }
 
@@ -1888,6 +1954,7 @@
     document.querySelectorAll(".tab-panel").forEach((p) => {
       p.classList.toggle("active", p.id === `tab-${tabName}`);
     });
+    if (tabName === "news") maybeAutoRefreshNews();
     if (tabName === "recordings") renderRecordingsTab();
     if (tabName === "today") renderToday();
   }
@@ -2173,6 +2240,16 @@
         e.target.value = "";
       }
     };
+
+    // PWAを開きっぱなしで翌朝を迎えた場合や画面復帰時に最新ニュースを自動確認
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") {
+        maybeAutoRefreshNews();
+      }
+    });
+    window.addEventListener("online", () => {
+      loadNews(false, true);
+    });
   }
 
   function registerPwa() {
