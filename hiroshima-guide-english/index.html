@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#b43b2c" />
+  <title>広島ガイド 毎朝ニュース＆語学ステップアップ道場</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- ヘッダー -->
+    <header class="app-header">
+      <div class="header-top">
+        <div class="brand">
+          <img src="./icons/icon.svg" alt="鳥居アイコン" class="brand-icon" />
+          <div>
+            <h1>広島ガイド道場</h1>
+            <p class="brand-sub">毎朝ニュース × 英語・初歩中国語 × 録音見直し</p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="学習言語の切り替え">
+            <button id="btnLangEn" class="lang-btn active" type="button">🇺🇸 英語</button>
+            <button id="btnLangZh" class="lang-btn" type="button">🇹🇼 中国語</button>
+          </div>
+          <button id="btnOpenSettings" class="icon-btn" type="button" title="マイク・音声設定">⚙️ 設定</button>
+        </div>
+      </div>
+
+      <!-- 音声＆レベル＆マイククイックバー -->
+      <div class="quick-bar">
+        <div class="quick-group">
+          <span>レベル：</span>
+          <div class="level-switch" role="group" aria-label="難易度レベル切替">
+            <button id="btnLvBeginner" class="level-btn active" data-level="beginner" type="button">🌱 初級</button>
+            <button id="btnLvIntermediate" class="level-btn" data-level="intermediate" type="button">⛩️ 中級</button>
+            <button id="btnLvAdvanced" class="level-btn" data-level="advanced" type="button">🔥 上級</button>
+          </div>
+        </div>
+        <div class="quick-group">
+          <label for="accentSelect">音声：</label>
+          <select id="accentSelect" aria-label="音声アクセント選択"></select>
+        </div>
+        <div class="quick-group">
+          <label for="rateRange">速度：<span id="rateValue">0.85x</span></label>
+          <input id="rateRange" type="range" min="0.65" max="1.20" step="0.05" value="0.85" />
+        </div>
+        <div class="quick-group toggles">
+          <label class="toggle-chip">
+            <input type="checkbox" id="toggleKana" checked />
+            <span>発音ヒント</span>
+          </label>
+          <label class="toggle-chip">
+            <input type="checkbox" id="toggleJa" checked />
+            <span>日本語訳</span>
+          </label>
+        </div>
+      </div>
+    </header>
+
+    <!-- メインタブナビゲーション -->
+    <nav class="main-nav" role="tablist" aria-label="メインメニュー">
+      <button class="nav-tab active" data-tab="news" role="tab" aria-selected="true" type="button">
+        <span class="nav-icon">📰</span>
+        <span class="nav-label">毎朝ニュース</span>
+      </button>
+      <button class="nav-tab" data-tab="today" role="tab" aria-selected="false" type="button">
+        <span class="nav-icon">📅</span>
+        <span class="nav-label">今日のタスク</span>
+      </button>
+      <button class="nav-tab" data-tab="dojo" role="tab" aria-selected="false" type="button">
+        <span class="nav-icon">🎙️</span>
+        <span class="nav-label">発音道場</span>
+      </button>
+      <button class="nav-tab" data-tab="roleplay" role="tab" aria-selected="false" type="button">
+        <span class="nav-icon">🗣️</span>
+        <span class="nav-label">模擬案内</span>
+      </button>
+      <button class="nav-tab" data-tab="recordings" role="tab" aria-selected="false" type="button">
+        <span class="nav-icon">🎧</span>
+        <span class="nav-label">録音帳＆復習</span>
+      </button>
+    </nav>
+
+    <!-- メインコンテンツ -->
+    <main class="app-main">
+      <!-- タブ1: 毎朝の最新ニュース -->
+      <section id="tab-news" class="tab-panel active" role="tabpanel">
+        <div class="panel-head">
+          <div>
+            <h2>📰 毎朝の広島・岩国・島根 観光＆趣味ニュース</h2>
+            <p class="muted" id="newsUpdatedAt">最終更新：読み込み中...</p>
+          </div>
+          <div class="panel-head-actions">
+            <button id="btnNewsBookmarkFilter" class="btn btn-outline" type="button">★ ネタ帳のみ (<span id="bookmarkCount">0</span>)</button>
+            <button id="btnReloadNews" class="btn btn-secondary" type="button">🔄 最新を読み直す</button>
+          </div>
+        </div>
+
+        <div class="search-row">
+          <input id="newsSearchInput" type="search" placeholder="キーワード絞り込み（例：宮島、界、ドライブ・マイ・カー、温泉、呉…）" />
+        </div>
+
+        <div id="newsCategoryChips" class="chip-bar" aria-label="ニュースジャンル"></div>
+        <div id="newsList" class="card-grid"></div>
+      </section>
+
+      <!-- タブ2: 今日のタスク -->
+      <section id="tab-today" class="tab-panel" role="tabpanel">
+        <div class="panel-head">
+          <div>
+            <h2>📅 今日のステップアップ・メニュー</h2>
+            <p class="muted">療養中も無理なく続けられる体調別コースを選べます。</p>
+          </div>
+          <div class="streak-badge">
+            <span>🔥 連続学習</span>
+            <strong id="streakDays">0日</strong>
+          </div>
+        </div>
+
+        <div class="course-selector" role="group" aria-label="今日のコース選択">
+          <button class="course-btn" data-course="light" type="button">
+            <strong>🌿 軽め（10分）</strong>
+            <span>ニュース確認＋3フレーズ</span>
+          </button>
+          <button class="course-btn active" data-course="standard" type="button">
+            <strong>⛩️ 標準（20分）</strong>
+            <span>ニュース＋5フレーズ＋Q&amp;A</span>
+          </button>
+          <button class="course-btn" data-course="deep" type="button">
+            <strong>🔥 しっかり（30分）</strong>
+            <span>ニュース＋8フレーズ＋模擬案内</span>
+          </button>
+        </div>
+
+        <div class="card progress-card">
+          <div class="progress-head">
+            <h3>今日の達成度</h3>
+            <strong id="todayPercent">0%</strong>
+          </div>
+          <div class="progress-track">
+            <div id="todayProgressBar" class="progress-fill" style="width: 0%"></div>
+          </div>
+          <div class="checklist">
+            <label class="check-item">
+              <input type="checkbox" id="chkNews" />
+              <span>📰 今朝の広島・岩国・島根ニュースをチェックした</span>
+            </label>
+            <label class="check-item">
+              <input type="checkbox" id="chkEn" />
+              <span>🇺🇸 英語の発音＆リスニング練習をした（<span id="todayEnCount">0</span>回）</span>
+            </label>
+            <label class="check-item">
+              <input type="checkbox" id="chkZh" />
+              <span>🇹🇼 初歩中国語を3フレーズ音読した（<span id="todayZhCount">0</span>回）</span>
+            </label>
+            <label class="check-item">
+              <input type="checkbox" id="chkRp" />
+              <span>🗣️ 模擬案内ロールプレイに1問挑戦した（<span id="todayRpCount">0</span>回）</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head-inline">
+            <h3>🎯 今日のおすすめフレーズ（<span id="todayLangBadge">英語</span>・<span id="todayLevelBadge">🌱 初級</span>）</h3>
+            <button id="btnShuffleToday" class="btn btn-sm btn-outline" type="button">🔀 入れ替え</button>
+          </div>
+          <div id="todayPhraseList" class="mini-list"></div>
+        </div>
+
+        <div class="card">
+          <h3>📆 直近14日間の積み上げカレンダー</h3>
+          <div id="calendarGrid" class="calendar-grid"></div>
+        </div>
+      </section>
+
+      <!-- タブ3: ステップ別・発音＆録音道場 -->
+      <section id="tab-dojo" class="tab-panel" role="tabpanel">
+        <div class="panel-head">
+          <div>
+            <h2 id="dojoHeading">🎙️ ステップ別・発音＆録音道場（英語・🌱 初級）</h2>
+            <p class="muted" id="dojoSubText">まずは3〜6語の超シンプルな英語から！慣れたら上部のボタンで中級・上級へステップアップできます。</p>
+          </div>
+          <div class="dojo-stats">
+            <span>クリア済み：<strong id="dojoClearedCount">0</strong> / <span id="dojoTotalCount">0</span></span>
+          </div>
+        </div>
+
+        <div class="inline-level-bar" role="group" aria-label="道場レベル切替">
+          <button class="inline-lv-btn active" data-level="beginner" type="button">🌱 初級（超かんたん）</button>
+          <button class="inline-lv-btn" data-level="intermediate" type="button">⛩️ 中級（基本の1文）</button>
+          <button class="inline-lv-btn" data-level="advanced" type="button">🔥 上級（実戦プロ）</button>
+        </div>
+
+        <div id="dojoCategoryChips" class="chip-bar"></div>
+
+        <!-- 練習カード本体 -->
+        <div class="card practice-stage" id="practiceStage">
+          <div class="stage-meta">
+            <span id="phraseStepBadge" class="badge badge-primary">STEP 1</span>
+            <span id="phraseCatBadge" class="badge badge-soft">超初歩</span>
+            <span id="phraseClearBadge" class="badge badge-success hidden">✅ クリア済み</span>
+            <span class="stage-index" id="phraseIndexText">1 / 1</span>
+          </div>
+
+          <div class="phrase-box">
+            <div class="phrase-controls-top">
+              <label class="toggle-chip">
+                <input type="checkbox" id="toggleBlindListen" />
+                <span>🙈 文字を隠してリスニング</span>
+              </label>
+              <span id="activeVoiceNote" class="voice-note"></span>
+            </div>
+
+            <p id="phraseMainText" class="phrase-main"></p>
+            <p id="phraseSubText" class="phrase-sub hidden"></p>
+            <p id="phrasePinyin" class="phrase-pinyin hidden"></p>
+            <p id="phraseKana" class="phrase-kana"></p>
+            <p id="phraseJa" class="phrase-ja"></p>
+            <p id="phraseTip" class="phrase-tip"></p>
+          </div>
+
+          <!-- 再生ボタン群 -->
+          <div class="action-row">
+            <button id="btnPlayNormal" class="btn btn-primary" type="button">🔊 お手本を聞く</button>
+            <button id="btnPlaySlow" class="btn btn-secondary" type="button">🐢 ゆっくり聞く (0.7x)</button>
+            <button id="btnPlayRepeat3" class="btn btn-outline" type="button">🔁 3回連続シャドーイング</button>
+          </div>
+
+          <!-- マイク＆録音スタジオ -->
+          <div class="studio-box">
+            <div class="studio-head">
+              <strong>🎤 発音チェック ＆ 自分の声を録音して保存</strong>
+              <span id="micStatusBadge" class="badge badge-soft">マイク待機中</span>
+            </div>
+
+            <!-- リアルタイム音量メーター（USB Type-Cマイク確認用） -->
+            <div class="meter-wrap" aria-label="マイク音量メーター">
+              <span class="meter-label">入力レベル</span>
+              <div class="meter-track">
+                <div id="micLevelFill" class="meter-fill"></div>
+              </div>
+              <span id="micDeviceShort" class="meter-device">標準マイク</span>
+            </div>
+
+            <div class="action-row">
+              <button id="btnStartCheck" class="btn btn-accent" type="button">🎙️ 発音チェック＆録音スタート</button>
+              <button id="btnStopCheck" class="btn btn-danger hidden" type="button">⏹️ 停止して採点・保存</button>
+              <button id="btnManualClear" class="btn btn-outline" type="button">✅ 音読できた（自己チェック）</button>
+            </div>
+
+            <!-- 採点結果と直近録音の聞き比べ -->
+            <div id="evalResultBox" class="eval-box hidden">
+              <div class="eval-head">
+                <span class="eval-score-label">発音スコア：<strong id="evalScore">0%</strong></span>
+                <span id="evalJudge" class="badge"></span>
+              </div>
+              <div id="evalWordDiff" class="word-diff"></div>
+              <p class="eval-heard">認識された言葉：<span id="evalRecognized">-</span></p>
+              <div id="evalFeedbackBox" class="feedback-box hidden">
+                <div class="feedback-title">🔍 どこがどう悪かったか・具体的な直し方</div>
+                <ul id="evalFeedbackList" class="feedback-list"></ul>
+              </div>
+              <div id="latestAudioActions" class="action-row hidden">
+                <button id="btnCompareLatest" class="btn btn-primary btn-sm" type="button">🆚 お手本 → 自分の声を連続聞き比べ</button>
+                <button id="btnPlayLatestOnly" class="btn btn-secondary btn-sm" type="button">▶️ 自分の録音だけ聞く</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 前後ナビ -->
+          <div class="stage-nav">
+            <button id="btnPrevPhrase" class="btn btn-outline" type="button">⬅️ 前のフレーズ</button>
+            <button id="btnNextPhrase" class="btn btn-primary" type="button">次のフレーズ ➡️</button>
+          </div>
+        </div>
+
+        <!-- フレーズ一覧ジャンプ -->
+        <div class="card">
+          <h3>📋 このカテゴリのフレーズ一覧</h3>
+          <div id="dojoPhraseQuickList" class="mini-list"></div>
+        </div>
+      </section>
+
+      <!-- タブ4: 模擬案内ロールプレイ (STEP 4) -->
+      <section id="tab-roleplay" class="tab-panel" role="tabpanel">
+        <div class="panel-head">
+          <div>
+            <h2 id="rpHeading">🗣️ 模擬案内ロールプレイ（英語・🌱 初級）</h2>
+            <p class="muted" id="rpSubText">まずは初級の短い質問に3〜6語で即答する練習から始めましょう！</p>
+          </div>
+        </div>
+
+        <div class="inline-level-bar" role="group" aria-label="模擬案内レベル切替">
+          <button class="inline-lv-btn active" data-level="beginner" type="button">🌱 初級（3〜6語で即答）</button>
+          <button class="inline-lv-btn" data-level="intermediate" type="button">⛩️ 中級（1〜2文で案内）</button>
+          <button class="inline-lv-btn" data-level="advanced" type="button">🔥 上級（欧米VIP対応）</button>
+        </div>
+
+        <div id="rpScenarioChips" class="chip-bar"></div>
+
+        <div class="card practice-stage" id="rpStage">
+          <div class="stage-meta">
+            <span id="rpGuestBadge" class="badge badge-primary">🇺🇸 米国クルーズ客</span>
+            <span id="rpSceneBadge" class="badge badge-soft">宮島</span>
+            <span class="stage-index" id="rpIndexText">1 / 1</span>
+          </div>
+
+          <div class="guest-bubble">
+            <div class="guest-head">
+              <strong id="rpGuestName">ゲストからの質問</strong>
+              <label class="toggle-chip">
+                <input type="checkbox" id="toggleRpHideText" checked />
+                <span>🙈 質問文を隠す（耳だけで聞く）</span>
+              </label>
+            </div>
+            <p id="rpQuestionText" class="phrase-main"></p>
+            <p id="rpQuestionJa" class="phrase-ja hidden"></p>
+            <div class="action-row">
+              <button id="btnRpPlayGuest" class="btn btn-primary" type="button">🔊 ゲストの質問を聞く</button>
+              <button id="btnRpPlayGuestSlow" class="btn btn-secondary" type="button">🐢 ゆっくり聞く</button>
+              <button id="btnRpShowHint" class="btn btn-outline" type="button">💡 回答ヒント3語を見る</button>
+            </div>
+            <div id="rpHintBox" class="hint-box hidden"></div>
+          </div>
+
+          <div class="studio-box">
+            <div class="studio-head">
+              <strong>🎤 あなたの回答を声に出して録音チャレンジ</strong>
+              <span id="rpRecStatus" class="badge badge-soft">待機中</span>
+            </div>
+            <div class="action-row">
+              <button id="btnRpRecordStart" class="btn btn-accent" type="button">🎙️ 声で回答＆録音スタート</button>
+              <button id="btnRpRecordStop" class="btn btn-danger hidden" type="button">⏹️ 回答を終了して見比べる</button>
+              <button id="btnRpRevealAnswer" class="btn btn-outline" type="button">📖 模範回答を見る</button>
+            </div>
+            <p id="rpUserSpoken" class="eval-heard hidden">あなたの回答（音声認識）：<span id="rpUserSpokenText">-</span></p>
+            <div id="rpFeedbackBox" class="feedback-box hidden">
+              <div class="feedback-title">🔍 発音・表現の具体的なアドバイス（模範回答との比較）</div>
+              <ul id="rpFeedbackList" class="feedback-list"></ul>
+            </div>
+          </div>
+
+          <div id="rpModelAnswerBox" class="model-answer hidden">
+            <h4>✅ プロガイドのシンプル模範回答</h4>
+            <p id="rpModelText" class="phrase-main"></p>
+            <p id="rpModelPinyin" class="phrase-pinyin hidden"></p>
+            <p id="rpModelKana" class="phrase-kana"></p>
+            <p id="rpModelJa" class="phrase-ja"></p>
+            <p id="rpModelTip" class="phrase-tip"></p>
+            <div class="action-row">
+              <button id="btnRpPlayModel" class="btn btn-primary btn-sm" type="button">🔊 模範回答を聞く</button>
+              <button id="btnRpCompare" class="btn btn-secondary btn-sm hidden" type="button">🆚 模範回答 → 自分の回答を聞き比べ</button>
+            </div>
+          </div>
+
+          <div class="stage-nav">
+            <button id="btnRpPrev" class="btn btn-outline" type="button">⬅️ 前の質問</button>
+            <button id="btnRpNext" class="btn btn-primary" type="button">次の質問 ➡️</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- タブ5: マイ録音帳 ＆ 苦手復習 -->
+      <section id="tab-recordings" class="tab-panel" role="tabpanel">
+        <div class="panel-head">
+          <div>
+            <h2>🎧 マイ録音帳 ＆ 苦手フレーズ自動復習</h2>
+            <p class="muted">録音音声は100%あなたの端末内（IndexedDB）にだけ安全保存されます。後から何度でも見直せます。</p>
+          </div>
+        </div>
+
+        <!-- 苦手自動復習 -->
+        <div class="card">
+          <div class="card-head-inline">
+            <h3>🔥 苦手フレーズ復習リスト（80点未満が自動追加）</h3>
+            <span id="weakCountBadge" class="badge badge-danger">0件</span>
+          </div>
+          <div id="weakList" class="mini-list"></div>
+        </div>
+
+        <!-- マイ録音帳 -->
+        <div class="card">
+          <div class="card-head-inline">
+            <h3>🎙️ 保存済みの発音録音ライブラリ（<span id="recTotalCount">0</span>件）</h3>
+            <select id="recLangFilter" aria-label="録音言語フィルタ">
+              <option value="all">すべて表示</option>
+              <option value="en">英語のみ</option>
+              <option value="zh">中国語のみ</option>
+            </select>
+          </div>
+          <div id="recordingList" class="recording-list"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- 設定モーダル（USB Type-Cマイク選択・バックアップ） -->
+  <div id="settingsModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="settingsTitle">⚙️ マイク・音声・データ引継ぎ設定</h3>
+        <button id="btnCloseSettings" class="icon-btn" type="button">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="setting-block">
+          <h4>🎤 使用するマイク（USB Type-C外付けマイク対応）</h4>
+          <p class="muted small">USB Type-Cマイクを挿してから「マイク一覧を更新」を押すと選択できます。</p>
+          <div class="action-row">
+            <select id="micDeviceSelect" class="full-select">
+              <option value="">標準マイク（自動）</option>
+            </select>
+            <button id="btnRefreshMics" class="btn btn-secondary btn-sm" type="button">🔄 マイク一覧を更新</button>
+          </div>
+          <button id="btnTestMicMeter" class="btn btn-outline btn-sm" type="button">📊 マイクの入り具合をテスト（5秒）</button>
+          <div class="meter-wrap mt-8">
+            <span class="meter-label">テスト音量</span>
+            <div class="meter-track">
+              <div id="testMicFill" class="meter-fill"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="setting-block">
+          <h4>💾 学習記録・ネタ帳のバックアップ（PC ⇄ スマホ引継ぎ）</h4>
+          <p class="muted small">学習カレンダー・クリア記録・苦手リスト・ニュースのネタ帳メモをファイル保存／復元できます（※録音音声は容量が大きいため各端末内に個別保存されます）。</p>
+          <div class="action-row">
+            <button id="btnExportData" class="btn btn-primary btn-sm" type="button">⬇️ バックアップを保存</button>
+            <label class="btn btn-outline btn-sm file-btn">
+              ⬆️ バックアップを復元
+              <input id="inputImportData" type="file" accept="application/json" hidden />
+            </label>
+          </div>
+        </div>
+
+        <div class="setting-block">
+          <h4>🔒 プライバシーと安全性</h4>
+          <p class="muted small">このアプリは外部サーバーへ録音データや学習履歴を一切送信しません。すべてお使いのブラウザ内部に保存されます。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- トースト通知 -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
