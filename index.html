@@ -250,8 +250,9 @@
             </div>
 
             <div class="action-row">
-              <button id="btnStartCheck" class="btn btn-accent" type="button">🎙️ 発音チェック＆録音スタート</button>
-              <button id="btnStopCheck" class="btn btn-danger hidden" type="button">⏹️ 停止して採点・保存</button>
+              <button id="btnStartSpeechOnly" class="btn btn-secondary" type="button">📝 1. 発音チェック（採点＆直し方）</button>
+              <button id="btnStartCheck" class="btn btn-accent" type="button">🎙️ 2. 声を録音（聞き比べ）</button>
+              <button id="btnStopCheck" class="btn btn-danger hidden" type="button">⏹️ 停止する</button>
               <button id="btnManualClear" class="btn btn-outline" type="button">✅ 音読できた（自己チェック）</button>
             </div>
 
@@ -336,8 +337,9 @@
               <span id="rpRecStatus" class="badge badge-soft">待機中</span>
             </div>
             <div class="action-row">
-              <button id="btnRpRecordStart" class="btn btn-accent" type="button">🎙️ 声で回答＆録音スタート</button>
-              <button id="btnRpRecordStop" class="btn btn-danger hidden" type="button">⏹️ 回答を終了して見比べる</button>
+              <button id="btnRpSpeechOnly" class="btn btn-secondary" type="button">📝 1. 発音・表現チェック（採点）</button>
+              <button id="btnRpRecordStart" class="btn btn-accent" type="button">🎙️ 2. 回答を録音（聞き比べ）</button>
+              <button id="btnRpRecordStop" class="btn btn-danger hidden" type="button">⏹️ 回答を停止</button>
               <button id="btnRpRevealAnswer" class="btn btn-outline" type="button">📖 模範回答を見る</button>
             </div>
             <p id="rpUserSpoken" class="eval-heard hidden">あなたの回答（音声認識）：<span id="rpUserSpokenText">-</span></p>

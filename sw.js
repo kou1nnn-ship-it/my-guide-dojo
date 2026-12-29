@@ -1,4 +1,4 @@
-const CACHE_NAME = "hiroshima-guide-dojo-v2";
+const CACHE_NAME = "hiroshima-guide-dojo-v4";
 const STATIC_ASSETS = [
   "./",
   "./index.html",
