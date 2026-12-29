@@ -13,6 +13,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -115,11 +116,29 @@ def fetch_category_news(cat: dict) -> list:
     req = urllib.request.Request(
         url,
         headers={
-            "User-Agent": "Mozilla/5.0 (compatible; HiroshimaGuideNewsBot/1.0)"
+            "User-Agent": (
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) "
+                "Chrome/131.0.0.0 Safari/537.36"
+            ),
+            "Accept": "application/rss+xml, application/xml;q=0.9, */*;q=0.8",
+            "Accept-Language": "ja,en-US;q=0.9,en;q=0.8",
         },
     )
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        xml_bytes = resp.read()
+    last_err = None
+    xml_bytes = b""
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                xml_bytes = resp.read()
+            last_err = None
+            break
+        except Exception as exc:
+            last_err = exc
+            if attempt < 2:
+                time.sleep(2.0 * (attempt + 1))
+    if last_err is not None:
+        raise last_err
 
     root = ET.fromstring(xml_bytes)
     items = []
@@ -179,7 +198,9 @@ def main():
         "errors": [],
     }
 
-    for cat in CATEGORIES:
+    for idx, cat in enumerate(CATEGORIES):
+        if idx > 0:
+            time.sleep(0.8)
         try:
             cat_items = fetch_category_news(cat)
             result["items"].extend(cat_items)
