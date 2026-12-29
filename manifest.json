@@ -1,0 +1,39 @@
+{
+  "id": "./",
+  "name": "広島ガイド 毎朝ニュース＆語学ステップアップ道場",
+  "short_name": "広島ガイド道場",
+  "description": "広島・廿日市・岩国・島根の観光ガイド向け。毎朝の最新ニュース＋英語（初級〜上級）＋初歩中国語＋発音録音＆診断アプリ。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f3ed",
+  "theme_color": "#b43b2c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
