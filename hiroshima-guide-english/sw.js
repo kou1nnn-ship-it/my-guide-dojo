@@ -1,4 +1,4 @@
-const CACHE_NAME = "hiroshima-guide-dojo-v1";
+const CACHE_NAME = "hiroshima-guide-dojo-v2";
 const STATIC_ASSETS = [
   "./",
   "./index.html",
@@ -6,7 +6,9 @@ const STATIC_ASSETS = [
   "./data.js",
   "./app.js",
   "./manifest.json",
-  "./icons/icon.svg"
+  "./icons/icon.svg",
+  "./icons/icon-192.png",
+  "./icons/icon-512.png"
 ];
 
 self.addEventListener("install", (event) => {
