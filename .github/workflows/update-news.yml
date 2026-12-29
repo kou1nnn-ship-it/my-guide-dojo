@@ -1,0 +1,37 @@
+name: 毎朝の広島・岩国・島根 観光ニュース自動更新
+
+on:
+  schedule:
+    # UTC 21:30 = 日本時間(JST) 毎朝 6:30
+    - cron: '30 21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: リポジトリをチェックアウト
+        uses: actions/checkout@v4
+
+      - name: Python セットアップ
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 最新日本語ニュースを取得
+        run: python scripts/fetch_news.py
+
+      - name: news.json の更新を自動コミット
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news.json
+          if git diff --cached --quiet; then
+            echo "ニュースの差分はありません。"
+          else
+            git commit -m "chore: 毎朝の広島・岩国・島根ニュースを自動更新"
+            git push
+          fi
