@@ -256,6 +256,12 @@
               <button id="btnManualClear" class="btn btn-outline" type="button">✅ 音読できた（自己チェック）</button>
             </div>
 
+            <!-- スマホ音声入力（Gboardマイク等）での確実な採点用 -->
+            <div class="manual-speech-row">
+              <input id="manualSpeechInput" type="text" class="manual-speech-input" placeholder="うまく認識されない時は、ここをタップしてスマホのキーボードのマイク🎤で話して「採点」を押せます" />
+              <button id="btnManualEval" class="btn btn-outline btn-sm" type="button">採点する</button>
+            </div>
+
             <!-- 採点結果と直近録音の聞き比べ -->
             <div id="evalResultBox" class="eval-box hidden">
               <div class="eval-head">

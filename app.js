@@ -521,14 +521,26 @@
     }
 
     if (!spokenText || !spokenText.trim()) {
+      const errDetail = options.recError || "";
+      const errHints = {
+        "no-speech": "声が聞き取れませんでした（no-speech）。スマホに近づいて、開始後すぐに少し大きめの声で話してみてください。",
+        "audio-capture": "マイクを起動できませんでした（audio-capture）。Pixel/Xiaomiの「Google」アプリと「Speech Services by Google」のマイク権限を許可してください。",
+        "not-allowed": "マイク使用がブロックされています（not-allowed）。Chromeアドレスバー左のマーク→権限→マイクを許可してください。",
+        "service-not-allowed": "ブラウザの音声認識サービスが許可されていません（service-not-allowed）。下の入力欄でスマホキーボードのマイク🎤を使うと確実に採点できます。",
+        "network": "音声認識サーバーと通信できませんでした（network）。Wi-Fiやモバイル通信を確認してください。",
+        "language-not-supported": "選択中の音声言語が端末の音声認識で非対応です（language-not-supported）。"
+      };
       return {
         allGood: false,
         items: [
           {
             target: "音声認識なし",
             heard: "",
-            issue: "言葉が文字として認識されませんでした",
-            advice: "①Pixelの設定→アプリ→「Google」→権限→マイクが許可されているか確認、②USBマイクで認識しない場合は一度外してスマホ内蔵マイクでお試しください、③話し始める前に1秒待ってからハッキリ話してみてください。"
+            issue: errDetail
+              ? `音声認識エラー（${errDetail}）で止まりました`
+              : "言葉が文字として認識されませんでした",
+            advice: errHints[errDetail] ||
+              "上のボタンで認識されない場合は、すぐ下の入力欄をタップして「スマホのキーボードのマイク🎤」で話してから「採点する」を押すと100%採点＆直し方が見られます！"
           }
         ]
       };
@@ -677,6 +689,7 @@
 
   // ===== 録音＋音声認識 開始・停止（Androidマイク競合ゼロ設計） =====
   let currentCaptureType = "record"; // "record" | "recognize"
+  let lastRecError = "";
 
   async function getSafeMicStream() {
     if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
@@ -786,48 +799,59 @@
       return;
     }
 
-    // モード2：発音文字チェック専用（Web Speech API 単独起動でマイク競合ゼロ）
+    // モード2：発音文字チェック専用（Android Chrome 安定設定：interimResults=false / continuous=false）
     const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
     if (!SpeechRec) {
-      showToast("このブラウザは発音文字認識に非対応です。「🎙️ 自分の声を録音」で聞き比べをご利用ください。");
+      showToast("このブラウザはWeb音声認識に非対応です。下の入力欄でキーボードのマイク🎤をお使いください。");
       return;
     }
 
+    lastRecError = "";
     try {
+      if (recognition) {
+        try {
+          recognition.abort();
+        } catch {}
+        recognition = null;
+      }
       recognition = new SpeechRec();
       recognition.lang = state.lang === "en"
         ? (state.enAccent === "non-native" ? "en-US" : state.enAccent)
         : state.zhAccent;
-      recognition.interimResults = true;
+      recognition.interimResults = false;
       recognition.continuous = false;
+      recognition.maxAlternatives = 1;
       isRecording = true;
 
       if (mode === "dojo") {
         $("btnStartCheck").classList.add("hidden");
         $("btnStartSpeechOnly").classList.add("hidden");
         $("btnStopCheck").classList.remove("hidden");
-        $("micStatusBadge").textContent = "📝 聞き取り中...（話し終えると自動採点）";
+        $("micStatusBadge").textContent = "📝 聞き取り中...（話すと自動採点）";
         $("micStatusBadge").className = "badge badge-primary";
       } else {
         $("btnRpRecordStart").classList.add("hidden");
         $("btnRpSpeechOnly").classList.add("hidden");
         $("btnRpRecordStop").classList.remove("hidden");
-        $("rpRecStatus").textContent = "📝 聞き取り中...（話し終えると自動採点）";
+        $("rpRecStatus").textContent = "📝 聞き取り中...（話すと自動採点）";
         $("rpRecStatus").className = "badge badge-primary";
       }
 
       recognition.onresult = (ev) => {
+        if (!ev.results) return;
         let full = "";
         for (let i = 0; i < ev.results.length; i++) {
-          full += ev.results[i][0].transcript + " ";
+          if (ev.results[i] && ev.results[i][0] && ev.results[i][0].transcript) {
+            full += ev.results[i][0].transcript + " ";
+          }
         }
-        latestSpokenText = full.trim();
+        if (full.trim()) {
+          latestSpokenText = full.trim();
+        }
       };
       recognition.onerror = (ev) => {
-        console.warn("音声認識エラー:", ev.error);
-        if (ev.error === "not-allowed" || ev.error === "service-not-allowed") {
-          showToast("音声認識のマイク許可がオフです。Chrome権限をご確認ください。");
-        }
+        lastRecError = ev.error || "unknown";
+        console.warn("音声認識エラー:", lastRecError);
       };
       recognition.onend = () => {
         if (isRecording && currentCaptureType === "recognize") {
@@ -837,8 +861,9 @@
       recognition.start();
     } catch (recErr) {
       isRecording = false;
+      lastRecError = recErr.name || "start-failed";
       console.warn("SpeechRecognition開始失敗:", recErr);
-      showToast("音声認識を開始できませんでした。");
+      showToast("音声認識を開始できませんでした。下の入力欄のキーボードマイクをお試しください。");
     }
   }
 
@@ -861,7 +886,7 @@
   function finishRecognitionOnly(mode) {
     isRecording = false;
     recognition = null;
-    resetCaptureButtons(mode, "採点完了", "badge badge-success");
+    resetCaptureButtons(mode, latestSpokenText ? "採点完了" : (lastRecError ? `エラー(${lastRecError})` : "認識なし"), latestSpokenText ? "badge badge-success" : "badge badge-danger");
 
     if (mode === "dojo") {
       const phrase = getCurrentDojoPhrase();
@@ -869,7 +894,8 @@
       const result = evaluateSpeech(phrase.text, latestSpokenText, state.lang, phrase.zhTw || "");
       const feedback = buildPronunciationFeedback(phrase.text, latestSpokenText, state.lang, result, {
         altText: phrase.zhTw || "",
-        pinyin: phrase.pinyin || ""
+        pinyin: phrase.pinyin || "",
+        recError: lastRecError
       });
       renderDojoEval(result, latestSpokenText, feedback);
 
@@ -883,7 +909,7 @@
         addWeak(phrase.id);
         showToast(`スコア ${result.score}%：下の「具体的な直し方」を確認してみましょう！`);
       } else {
-        showToast("言葉が認識されませんでした。もう少しマイクに近づいて試してください。");
+        showToast(lastRecError ? `認識エラー (${lastRecError})：下の詳細をご確認ください` : "言葉が認識されませんでした。");
       }
       saveState();
       renderDojo();
@@ -894,10 +920,11 @@
       const evalRes = evaluateSpeech(rp.model, latestSpokenText, state.lang, rp.modelTw || "");
       const rpFeedback = buildPronunciationFeedback(rp.model, latestSpokenText, state.lang, evalRes, {
         altText: rp.modelTw || "",
-        pinyin: rp.modelPinyin || ""
+        pinyin: rp.modelPinyin || "",
+        recError: lastRecError
       });
       $("rpUserSpoken").classList.remove("hidden");
-      $("rpUserSpokenText").textContent = latestSpokenText || "（認識されませんでした）";
+      $("rpUserSpokenText").textContent = latestSpokenText || (lastRecError ? `（エラー: ${lastRecError}）` : "（認識されませんでした）");
       $("rpModelAnswerBox").classList.remove("hidden");
       renderFeedbackList($("rpFeedbackBox"), $("rpFeedbackList"), rpFeedback, state.lang, getActiveAccent());
       const log = getTodayLog();
@@ -2016,6 +2043,16 @@
     $("btnStartCheck").onclick = () => startCapture("dojo", "record");
     $("btnStartSpeechOnly").onclick = () => startCapture("dojo", "recognize");
     $("btnStopCheck").onclick = () => stopCapture();
+    $("btnManualEval").onclick = () => {
+      const txt = ($("manualSpeechInput").value || "").trim();
+      if (!txt) {
+        showToast("上の欄に文字を入力（またはキーボードのマイク🎤で音声入力）してから押してください。");
+        return;
+      }
+      lastRecError = "";
+      latestSpokenText = txt;
+      finishRecognitionOnly("dojo");
+    };
     $("btnManualClear").onclick = () => {
       const p = getCurrentDojoPhrase();
       if (!p) return;

@@ -825,6 +825,23 @@ body {
   text-overflow: ellipsis;
 }
 
+.manual-speech-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  align-items: center;
+}
+
+.manual-speech-input {
+  flex: 1;
+  min-width: 160px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  font-size: 0.82rem;
+  background: #ffffff;
+}
+
 /* 採点結果 */
 .eval-box {
   margin-top: 14px;
