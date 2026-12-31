@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 08:48 JST",
+  "updatedAt": "2027-01-01 05:53 JST",
   "categories": [
     {
       "id": "hiroshima",
@@ -54,13 +54,40 @@
   ],
   "items": [
     {
+      "id": "hiroshima_d26dd39e",
+      "category": "hiroshima",
+      "title": "【広島 蔦屋書店】MAMBO POP-UP | イベント | 広島T-SITE",
+      "source": "蔦屋書店ポータル",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBncV9aajNlcDJvSHRtNS1ZZ2hLeUxiNS1qcE05Vmh1TE92Z1FfR09VSjB2V1BfdkhhTmc5YWhiNzI3ZEdjYjEzODc1T0ZRRkxkOWkxR1lUcWVWX3o4UWRrRm9PRUg1anA2bjBPb19YODlwWEs4ZThFdA?oc=5",
+      "publishedAt": "2027-01-01 00:27",
+      "timestamp": 1798730846
+    },
+    {
+      "id": "hiroshima_95224e8e",
+      "category": "hiroshima",
+      "title": "広島と韓国をつなぐWEBマップ「広島韓国TRIP MAP」公開！韓国語で観光情報と災害時の避難情報を発信",
+      "source": "TRILL",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9heGRlV3M1NU9zeHhGYzgzeUpDakNnaC1FcEhQbHlEaDVlYkJzRlN5U3kzMmZtS0YwWE5pZjNkYWJYUjdzWlV0ZFJ1d29HSEk?oc=5",
+      "publishedAt": "2026-12-31 13:07",
+      "timestamp": 1798690055
+    },
+    {
+      "id": "hiroshima_695f2b05",
+      "category": "hiroshima",
+      "title": "大人のいちご狩り（ストロベリーブッフェ）1月スタート！オリエンタルホテル広島最上階で",
+      "source": "広島ニュース 食べタインジャー",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wNzRpVlNVZnVtcG1qM0w0OVlVcTU2NmlSSy1lUGptRE1YY0RJNk1wUVFhdzJMNy1yOFlXemk1cXhMQVVFbnJMdG9GTmVWQUpXN281NzVSVTFsQQ?oc=5",
+      "publishedAt": "2026-12-31 12:15",
+      "timestamp": 1798686933
+    },
+    {
       "id": "hiroshima_b4f6eaa1",
       "category": "hiroshima",
       "title": "広島駅と街を巡る「ひろしまオーバルフェス」、3月20・21日開催 背広散歩やデニムの自転車イベントも",
       "source": "ツーリズムメディアサービス",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8wd3RVUGhfNXNtMzFrRFR5NFZneWktRV90aEUxQ25icTRJdnFLZ2IxdUg3UlBTZjZ0bVR3S0tlRkJMS3VJZUJid1Fn?oc=5",
       "publishedAt": "2026-12-31 08:21",
-      "timestamp": 1798672892
+      "timestamp": 1798672907
     },
     {
       "id": "hiroshima_79aa0405",
@@ -99,31 +126,22 @@
       "timestamp": 1798624893
     },
     {
-      "id": "hiroshima_66a81881",
-      "category": "hiroshima",
-      "title": "アパホテル〈広島駅前通〉建設状況 2026年12月｜広島駅前のホテル開発",
-      "source": "AND BUILD HIROSHIMA",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yOWZoWndkWUVrOXFWZ3ByUVZhekhPdTB2MjJFNUZpNXMzVWV1SG51MXVWUDBvNkVlY1ZUWVpDdjV0Q3ZEMzlGdU50M2pWQ01qeFRXeHRWR3pjQQ?oc=5",
-      "publishedAt": "2026-12-30 18:05",
-      "timestamp": 1798621552
+      "id": "iwakuni_8ad3d3e4",
+      "category": "iwakuni",
+      "title": "画像2 / 23＞生家や通った学校、好物だったスイーツまで！作家・宇野千代の故郷・山口県岩国でゆかりの地を巡る旅へ",
+      "source": "ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wdm1fQ3pmR0J1M1lENnFaTXB2NlpDZVpqdU04SzVtWkRrSl9TNUVhOWJFTWRSMkttNzlkY0NSR0N0UVd2MlA2aUZUX0pQLXJoamhLaWtIRGhmM0wwUlhKN0FlTDBPNHVtMUotWDJ3?oc=5",
+      "publishedAt": "2026-12-31 22:00",
+      "timestamp": 1798722030
     },
     {
-      "id": "hiroshima_c2aadad0",
-      "category": "hiroshima",
-      "title": "筋トレ×観光で魅力発信「マッスルツーリズム」 北海道北広島市のユニーク施策 市長自らハイ！ポーズ",
-      "source": "デイリースポーツ",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Dc2lFQlpyQXhWeDlTZ3phYXJiYnBacmdTS1lrY2phM0d4SktFeXFYelNwZG16ckVUWDZSRUQzYjVWMzRkdG1aLWMyWGJqbVZ4NDAtT2xCVXdfUQ?oc=5",
-      "publishedAt": "2026-12-30 18:00",
-      "timestamp": 1798621200
-    },
-    {
-      "id": "hiroshima_c50ef0d2",
-      "category": "hiroshima",
-      "title": "「筋トレ×観光」で街の魅力発信 北海道・北広島、市職員が企画",
-      "source": "日本海新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RUjdfYk9YMHVsVmIyd0VQd1ExLVh2UGtVSkNTc0g3TTFVOTM1eENENzFsWFNKLVpUdGdPNWo2Q3JLczdWUXZGb05fU3JOYmNI?oc=5",
-      "publishedAt": "2026-12-30 14:29",
-      "timestamp": 1798608576
+      "id": "iwakuni_e055b43b",
+      "category": "iwakuni",
+      "title": "スーパーコンステレーション飛行協会 Douglas DC-3 HB-IRJ 岩国空港 航空フォト | by totsu19さん 撮影2017年05月05日",
+      "source": "FlyTeam",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fbHZMeXBiR0w5T1QyWmh1MjhDOHQ0TVpucjdkVDljUnpJTVNJRkZpT3l2UWdtQXJPMWpVQjVfbVFCRUNtNG5V?oc=5",
+      "publishedAt": "2026-12-31 18:39",
+      "timestamp": 1798709956
     },
     {
       "id": "iwakuni_1c3ef0ed",
@@ -144,13 +162,13 @@
       "timestamp": 1798508336
     },
     {
-      "id": "iwakuni_dacac018",
+      "id": "iwakuni_8361a49f",
       "category": "iwakuni",
-      "title": "アメリカ海兵隊 Lockheed Martin F-35 Lightning II 169296 岩国空港 航空フォト | by totsu19さん 撮影2017年05月05日",
+      "title": "航空自衛隊 Mitsubishi F-15J Eagle 22-8811 岩国空港 航空フォト | by totsu19さん 撮影2017年05月05日",
       "source": "FlyTeam",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBhWWw4bU0yMGJYQ2ZsZWo0ZUlvc1RtbW5DYnhUYU8wdzY5b2VaZWpRSGt4N2F3RjdTS0w2T01MOFVmalBPR09r?oc=5",
-      "publishedAt": "2026-12-28 19:30",
-      "timestamp": 1798453846
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1YNk5xRWlIQWdqdmNmb0ZIUWVCRU1kT29DSVVBbzlkUkhzdmFiVU1wSWpQaURRWm51NXpTWFMzMHhaLVA2cjlB?oc=5",
+      "publishedAt": "2026-12-29 00:50",
+      "timestamp": 1798473037
     },
     {
       "id": "iwakuni_14c9ee26",
@@ -180,40 +198,40 @@
       "timestamp": 1798444800
     },
     {
-      "id": "iwakuni_fab0ab54",
-      "category": "iwakuni",
-      "title": "【ANA】年末年始 羽田〜山口宇部間の予約数は前年比92.4％ 気になる“ドカ雪”の影響は?全国の雪などのシミュレーションも掲載（ｔｙｓテレビ山口）",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zYzdydGRYSzFVdXR2dHdKclQwOWZmN01FS29ldXgyUlZyelJVdFhmOHNTTkI5NDFmN1FDdks0a3E0WEFhZjZFYmhIQWNJTjNJLWwyYXpTV1F5d1Qwd0JydmlQYWVtQ1hjUEJYU1ZMZ3FpYlQ2cHlRS2w3X0FYWXc?oc=5",
-      "publishedAt": "2026-12-27 13:50",
-      "timestamp": 1798347000
+      "id": "shimane_dbabd6ac",
+      "category": "shimane",
+      "title": "\" on X: \"10月 10日 東京都〜島根県サンライズ出雲 11日 島根県東部 12日 島根県出雲\"",
+      "source": "Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBwTmJnejZGWTdKcWVDeEJsN0hBbGpTc0Y5b3lZVzM3ZkpaZi1mQ2ZjdjFqQTQ3NHhOTklZ?oc=5",
+      "publishedAt": "2026-12-31 21:22",
+      "timestamp": 1798719752
     },
     {
-      "id": "iwakuni_815194c3",
-      "category": "iwakuni",
-      "title": "【先行】山口宇部空港に受験生応援の巨大絵馬/来年３月１４日まで受け付け",
-      "source": "山口新聞 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xb0lSZXpoeFYyNkF6UjRITVFHR19mMjdwbTdRZnlsRlVQcW5kWndQMW0wNzFLcVA2d0pkZXFLM0RBekxCeEIxaDRmdjY4NzBVTGFuSzVxbWFmMVV2WGxhZWt1TjRRZlhCOGc?oc=5",
-      "publishedAt": "2026-12-26 17:00",
-      "timestamp": 1798272000
+      "id": "shimane_c5d15560",
+      "category": "shimane",
+      "title": "島根県の出雲大社周辺で交通規制…31日午後10時～1月3日",
+      "source": "読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGdnhJZ0ZqZGNCc3dLalBBZWdSaEJWMjVkdlhzNFVWMFpQQzV0czJza0Q0ejNWVWY0NlRxNDBMOUhCZzZOME1sOXdjczRPYXhmRDlPejJIZlFSOUpVQ0pBdS1JNnVOUjVpY1dEMnl3aEJWUQ?oc=5",
+      "publishedAt": "2026-12-31 12:33",
+      "timestamp": 1798687980
     },
     {
       "id": "shimane_e8ba9d3e",
       "category": "shimane",
       "title": "JR西日本在来線の帰省ラッシュがピーク 松江駅も帰省客や観光客で混雑 島根県松江市（2026年12月30日掲載）",
       "source": "日テレNEWS NNN",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lWUxSZnk1a3M5cFM4eC1PSFRuM0VwaklSZ0pObEJyQ3V3Uy1MeEpwM3BxOUoxbi10cEdQR1NqUzZSaEtmRXU2ZUZYaFZia3ZBOTBDRjh4R1BfaDlnQkpPNGZ6cFkwNnphZXlncnBIeGRMWFI2ZXJtNXRHR3VzMjg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ1lNRnJiUzRmX3d1dVZsaTZlV0d0T29JZTVhdjZKWG85MTNZTFozcWc3QlpYNlE0OUQzaWN4amRqdTdUMUFncGtYajd5cjJqck9pRmZDWENtNmNxMlh2dG15SXVyTGxwS1ZqNEJ6M3lraGF5WGNyLXMtalJHczhDWlM2dmRVSFk?oc=5",
       "publishedAt": "2026-12-30 17:53",
       "timestamp": 1798620782
     },
     {
-      "id": "shimane_076d485e",
+      "id": "shimane_4a8634e7",
       "category": "shimane",
-      "title": "パトカーが無車検容疑車両を発見 運転手に職務質問すると…男から酒の臭い 無免許・酒気帯び運転で無職の男を現行犯逮捕 島根県出雲市 | BSSニュース | BSS山陰放送 (1ページ)",
-      "source": "TBS NEWS DIG",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CMXFhRmdaVmdlRHdVX2FXQ3R1dk1tQmh1QTB4Ri1KYTZ3U3ppU0wtcC1TY3otZXJacEhrdzkxYjQtb2ZwelJmejhmOW9mdEZYellVSGVGTm1CXzJMRV9OMThDazlaOWc?oc=5",
+      "title": "パトカーが無車検容疑車両を発見 運転手に職務質問すると…男から酒の臭い 無免許・酒気帯び運転で無職の男を現行犯逮捕 島根県出雲市（BSS山陰放送）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XSi1raFNkNFRoaTJqX0pOSzlOQ2NzWHczSWJBUzVveGYtdENoeXR4a3ZLSTVUQzRkVVZCVTJoY3FFQ1JrbnJ2dHZ1QVRHMXBuMXlFYlhEZVl5N2Q1TzZEZFZiU0VzZWJ2QW5VSkh4OEQ1SXhXN0NNU3RGVjdtSEE?oc=5",
       "publishedAt": "2026-12-30 11:00",
-      "timestamp": 1798596000
+      "timestamp": 1798596034
     },
     {
       "id": "shimane_e342c9c9",
@@ -223,15 +241,6 @@
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85WmpzRlJhTFZPeG44RnJhM29LckJhMkNnZS1HU2RJUUNyS2w2QUs1WklEeFVCMEtIUFhSYlV5M191NGlWV1RwUmVoZVAzWElRNUlwQVNzRFVhWnRKNFBZcGg2THhSV21XVjVjSkpwMFRNOEdlWEVHcl9Jbw?oc=5",
       "publishedAt": "2026-12-30 10:48",
       "timestamp": 1798595320
-    },
-    {
-      "id": "shimane_d90e1d2c",
-      "category": "shimane",
-      "title": "【島根・出雲】縁結びのまちで楽しむ「出雲グランピング REUNA -レウナ-」で新プラン販売開始！U25限定の夕食5,500円相当無料プランや、山陰の味覚を楽しむしし鍋プランが登場",
-      "source": "山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03S2VTLWNxc0tNeW9DTzZjTHBHcVpnLUx0NV9vRWJmbmNhMVhid0RtTmZGT3hSVjBCamx0V192M2F4WlhrLXpxLUUxNndXUXlsYkE?oc=5",
-      "publishedAt": "2026-12-30 06:11",
-      "timestamp": 1798578691
     },
     {
       "id": "shimane_c17999ce",
@@ -252,15 +261,6 @@
       "timestamp": 1798534840
     },
     {
-      "id": "shimane_829fb29d",
-      "category": "shimane",
-      "title": "出雲市の市営住宅で火事…焼け跡から１人の遺体 この住宅に住んでいた70代男性と連絡取れず 島根県出雲市",
-      "source": "日テレNEWS NNN",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTWs3RVl2YjlRb1V4UGd3ZTZ5NTNiN2hSQnJVbVpid1dCNTAxdVB2X1JSVnpuclduNkNuSFI1aTE0S0JkekVaR3NMcFprbnNNS1NaMlZoaUpITUVUNUNUZ21Ya2FRMTVWNERCaXA2aUZXYzVTVnFvOVVmRnN0LWxoWWdHMXFxQ1E?oc=5",
-      "publishedAt": "2026-12-29 12:28",
-      "timestamp": 1798514882
-    },
-    {
       "id": "shimane_56a42965",
       "category": "shimane",
       "title": "年末年始、どこ行こう？島根県のお出かけイベントまとめ【2026-2027】",
@@ -268,6 +268,33 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01LVRsR1hmWGVDaXdXSmg5a1JObDlvNkw5ckxMZUxSMFhzZm16MDhfZGwxWEdMTVFFTVNiX1JzaWMyc2p2VFZMR1VOR2hSaU95VEs4?oc=5",
       "publishedAt": "2026-12-29 09:35",
       "timestamp": 1798504556
+    },
+    {
+      "id": "history_49a3b05b",
+      "category": "history",
+      "title": "初詣を前に「兄が受験に受かるように」 お守り19万体や破魔矢ずらり 広島城三の丸「SOKO CAFE」は年またぎ営業",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhLW43XzVHcU8wSWtrYVZ5NnJPTmpaQk1kZU9sUVJZR2VOUld3U01KQ1B1bDdaeDBMd0JmMm9RekpLeU9fb3FhWVBiSmU4eGJyWVNyZDdMQkdHdjNFUUU2Y0tUTWgwb1o2cUMyMnN4bmhpRXdKZVd6MWxndXpUc3M?oc=5",
+      "publishedAt": "2026-12-31 16:52",
+      "timestamp": 1798703534
+    },
+    {
+      "id": "history_112c45a9",
+      "category": "history",
+      "title": "開館200日前！広島城三の丸歴史館 シンボルマークおよびロゴ決定！",
+      "source": "山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12dDI0Q3RiRzNSXzVQbVhheU9RcVp5SnlwbmhlekdnUmMyWEQ5WG9hUVNqb09DbnQtQW8xRGxaamFTMXFYQWtDVHpnUTVIeDNZZUxPWFp5aHJDV1kzVG1RMUxsY0R2SHc?oc=5",
+      "publishedAt": "2026-12-31 13:28",
+      "timestamp": 1798691324
+    },
+    {
+      "id": "history_bbee5d5b",
+      "category": "history",
+      "title": "武将茶人・上田宗箇の「武将印」が広島城に初登場。上田宗箇流 初監修のカフェ「SOKO CAFE」にて限定販売",
+      "source": "山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOa1pXazBVbEtuU3VkaG40RUYtZ2ZsekFoTDdpREF3TmhpN1RSejVOQ1dURXVZSW1NX0c0Szk1MmNvTW5aUHJmb0lKVDdkcGJkOEJoY0hEYU1mZUhVVFkzTUhLUVdkVDA?oc=5",
+      "publishedAt": "2026-12-31 05:06",
+      "timestamp": 1798661212
     },
     {
       "id": "history_72339e57",
@@ -288,15 +315,6 @@
       "timestamp": 1798599372
     },
     {
-      "id": "history_112c45a9",
-      "category": "history",
-      "title": "開館200日前！広島城三の丸歴史館 シンボルマークおよびロゴ決定！",
-      "source": "山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzZUk4M2ZSdWl5THB4NlUtTUVZd1Ayc1ozYTNKTE54Wl9TbGJ1akdONmpwWTdacTk1Y3IzOC00cE9Yd0U5WThKdFN0MHN2WkFBMGZ4a1cxNmdPV25xcHRRM2ctZnZqZ2VmWHVsQ3ZVYw?oc=5",
-      "publishedAt": "2026-12-30 10:48",
-      "timestamp": 1798595326
-    },
-    {
       "id": "history_9cb4da9d",
       "category": "history",
       "title": "画像 | 大阪城でも姫路城でも熊本城でもない…｢秀吉時代の貴重な天守｣が400年後の今も残る\"国宝の城2つ\"",
@@ -304,6 +322,15 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84cHY3UENYVVZzMkdBNllucnVuUkNzOFJEaU92ZmxxRG04N3FZZ2ItckZCODhfM1llVVBtY0FkTjk1bVFNQXN0eUlWazNwSTRMcl9mQg?oc=5",
       "publishedAt": "2026-12-29 16:48",
       "timestamp": 1798530503
+    },
+    {
+      "id": "history_18a5928b",
+      "category": "history",
+      "title": "一旗プロデュース「広島城 宵めぐり 2026」を12月18日から2027年1月11日まで広島市で開催。史上初・広島城天守のプロジェクションマッピングと広島城を光で彩る期間限定ナイトタイムイベント。",
+      "source": "山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCbWQ5TmpGZXFjb2NyTTBTSWw5TXY2dnZCX0F5TERyQ3hac2dac1NNc3hNN2NNUVhFZHNuYkV6dUNtcmRXYUlxZmFyOFBHY21YallvY3lPTGZLcmJn?oc=5",
+      "publishedAt": "2026-12-29 05:54",
+      "timestamp": 1798491254
     },
     {
       "id": "history_7dedf2d5",
@@ -315,31 +342,22 @@
       "timestamp": 1798358400
     },
     {
-      "id": "history_71032350",
-      "category": "history",
-      "title": "磯田道史の歴史をゆく2時間SP「天下人の名城 特別公開」大和郡山城の「日本最高」金箔瓦、大坂城の地下に眠る“謎の石垣”、世界遺産・姫路城の非公開エリアに潜入！12月26日（土）夜7時放送",
-      "source": "BS日テレ",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zZ1M1VHlTeXVXWE40TExtR2s2R2xtUWdsZ3I3ZEdTSEdFeUhQV1ZUdzRicGZFTHBuSkpNMmx2RUZsMV9PRWRlejZlUDdlY1MxdnZRVXRYNXBnS29wRDZmbWtOMA?oc=5",
-      "publishedAt": "2026-12-25 17:00",
-      "timestamp": 1798185600
+      "id": "gourmet_63458192",
+      "category": "gourmet",
+      "title": "【広島・下祇園】パリッと香ばしい麺×たっぷりネギ！地元で愛される名店「三幸焼」『お好み焼 三幸』",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa1BkWnN5aF9wQjlFNEE0NGFaX01UdnRpVkIzRVQ1WS01WWhHMmdhX1lFOUxiejYycjI5VGVfZ2Z4RGRjTzJKQ1A1MkJmT1VWLUpsam1JTzdySDBSQXVFTnVWT0RQYVRlRXFRLVoxOHVXSlFlY0tmenRPd1hTaHd1bk1lOTMyS2Q5?oc=5",
+      "publishedAt": "2026-12-31 19:57",
+      "timestamp": 1798714645
     },
     {
-      "id": "history_2cabc43d",
-      "category": "history",
-      "title": "【磯田道史の歴史をゆく】「天下人の名城 特別公開2時間SP」12月26日 BS日テレ 姫路城、大坂城、大和郡山城に迫る 非公開エリアに潜入",
-      "source": "美術展ナビ",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yaDR0aE1kbDNwcG9VYXJveUpuZGVISHIwUUhvMVBGZGJPZUZ2cmd3WHFqbWFraGtYMHFaX2VkWjBGSlBZV0ZhdHJfTVFtTzB5NVMxQVIxV0xHa21HX1JfVUk0elp2M25E?oc=5",
-      "publishedAt": "2026-12-25 12:00",
-      "timestamp": 1798167600
-    },
-    {
-      "id": "history_77277c26",
-      "category": "history",
-      "title": "【開催中】「広島城 宵めぐり 2026」を2027年1月11日まで開催。公式記録写真を公開。史上初・広島城天守をプロジェクションマッピングと光で彩る期間限定イベント。オリジナル御城印の来場者特典も",
-      "source": "Glocal Mission Times",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fbGpfYTJkSWNxUGNIYzlKNkUyRGxWX0tnenhyQ2liNm1Kam5VVjZMM3VrOExFM3JXNzNvLTdUY0NLbklBeEhGTnU1ZUFNNUlDRFdMQUtn?oc=5",
-      "publishedAt": "2026-12-21 21:25",
-      "timestamp": 1797855942
+      "id": "gourmet_0cbfb55e",
+      "category": "gourmet",
+      "title": "広島中華そばの人気老舗フランチャイズ店全4店食べ歩き！",
+      "source": "ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jcFBwTGZQR0hRUDgtMUo3VGNrenJrNGV2OXlLdlFHRjN4QjZKYXRBMWxEaXh1SUQ0LWFRUWlIQ0IySnZ1MWFVWHdUNVFxcTR1eHlrdUFWTGxqc2dBdnBv?oc=5",
+      "publishedAt": "2026-12-31 13:36",
+      "timestamp": 1798691819
     },
     {
       "id": "gourmet_79aa0405",
@@ -396,24 +414,6 @@
       "timestamp": 1798460328
     },
     {
-      "id": "gourmet_b0995a9c",
-      "category": "gourmet",
-      "title": "広島グルメ】創業66年の老舗出雲そば店「大黒屋」で味わう名物三色割子そばと絶品のどぐろで一人飲み",
-      "source": "ライブドアニュース",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xa0pUZmdlUlEwQS1XUDZjRUVzaW5RemRyZ3Z6QnIxRzRvUm1ybkM0UkhlNjhsOFJYdVgxVkhweW9vQzIxYTA4STJRUTNmb3pQb1ZOOTlWb2Izb1VZVkVqNi0xVzhjLWlCV3RqdEF4TWZSUUlnc2VsNTF3?oc=5",
-      "publishedAt": "2026-12-27 20:16",
-      "timestamp": 1798370170
-    },
-    {
-      "id": "gourmet_399b8c97",
-      "category": "gourmet",
-      "title": "全国100種類の日本酒と広島グルメを堪能！「広島ふるさと祭り2027」が、1/8(金)〜11(月・祝)に東京・上野恩賜公園で開催",
-      "source": "SAKETIMES",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMG5TNlM4Y1l3dEFCc1ltREJfSWxVU0lVbzk4NHliNF91OEwyZm1ERm9TaWF2S3YwNnotaE13cG9yNDFXa2tZMTRTZW10WHVEVzBkVUktb0VvRjFjNnZCTmVvMERKUW1RaXUwRlRaVGZ2Z29TbzAyeWUwdkxzU0VIbmhn?oc=5",
-      "publishedAt": "2026-12-26 01:46",
-      "timestamp": 1798217197
-    },
-    {
       "id": "onsen_9e599df4",
       "category": "onsen",
       "title": "【広島県・初詣2027】参拝時間やアクセス、例年の人出など情報満載！広島の初詣スポットおすすめ4選",
@@ -421,15 +421,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RNUY5alV3bVNWVmhocGNEclVfbW1sXy1BeFBGdFVSN2FFVUpaOHFURDh2WHptVktNWVZwS0lGa1YtQTVDRWlSMTN6ZUd6dXRl?oc=5",
       "publishedAt": "2026-12-11 17:00",
       "timestamp": 1796976000
-    },
-    {
-      "id": "onsen_abf55a7f",
-      "category": "onsen",
-      "title": "【界 出雲】今こそ訪れたい、映画やドラマのロケ地・島根へ！神話と「たたら製鉄」が息づく地で心身をととのえる「出雲大社お詣り支度プラン」",
-      "source": "ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IU2dkZVJnUl9QTFJ6WEVWSTljZVdyaDhsaEFvTG1ta0pTbzN1ZkJtQUFEdHVfS054X0xYbUtoLXdoQjBST0hTZlptZEM0eEVtRTRzSQ?oc=5",
-      "publishedAt": "2026-12-03 06:45",
-      "timestamp": 1796247923
     },
     {
       "id": "onsen_49319ecb",
@@ -486,6 +477,15 @@
       "timestamp": 1779778800
     },
     {
+      "id": "onsen_b5aa4597",
+      "category": "onsen",
+      "title": "星野リゾート【界 宮島】は2026年7月開業、温泉ブランドとして広島に石風呂を復活！",
+      "source": "広島ニュース 食べタインジャー",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJSzZGTTVWbTMwaUlDNWFWZndZZzE2U1dFc09SMG5BRFdZcGwtS2FQdW1UUEZsakRvTDNFYm5XTXNyMlpuOU1sX2xnTVk3NXdHS2hKdmxfaEVjOWh0anJpZEZ6eXZnVFNTbGcw?oc=5",
+      "publishedAt": "2026-04-22 16:00",
+      "timestamp": 1776841200
+    },
+    {
       "id": "shrine_476bfaeb",
       "category": "shrine",
       "title": "広島県のおすすめ初詣スポット、2027年の初詣行事やご利益は？",
@@ -531,6 +531,15 @@
       "timestamp": 1793779200
     },
     {
+      "id": "shrine_907a3dd7",
+      "category": "shrine",
+      "title": "【10/17】尾道市で「第21回 尾道灯りまつり」開催。ぼんぼりが照らす秋の夜のそぞろ歩きを楽しもう",
+      "source": "ひろしまリード",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAySnNLUGhlUzh0enprR01kVVQtRWswVEJYemNjbVBmaExLX3U1c2p2ZjgwUzN0LWFJeTZSZTVkYl9YVWVVR0tFc29BOUpxNUtMcGc?oc=5",
+      "publishedAt": "2026-10-06 16:00",
+      "timestamp": 1791270000
+    },
+    {
       "id": "shrine_d46639bd",
       "category": "shrine",
       "title": "尾道・西國寺 仁王門の大わら草履、13年ぶりの掛け替え──藁1トンを市民173人の手で編み、11月21日に奉納。クラウドファンディングは目標100万円を達成",
@@ -549,13 +558,13 @@
       "timestamp": 1787122800
     },
     {
-      "id": "shrine_c09240a5",
-      "category": "shrine",
-      "title": "広島・宮島の火災「根拠ない誹謗中傷やめて」 出火元の寺が呼びかけ [広島県]",
-      "source": "朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NQkRjT3M2STZLbm1Kdl81NktCR0xVRGxqdFhDZ0hzOTVPS3pvNzZKZWhUOWlJSVBJUjZ5eXM0RTZRaU1JaHdWZ0YyRndXenpINW9LbXBIZHhQU2lGLTUzMmcxZGlBVU0?oc=5",
-      "publishedAt": "2026-06-17 16:00",
-      "timestamp": 1781679600
+      "id": "bicycle_e3546997",
+      "category": "bicycle",
+      "title": "50代、またひとつ夢を叶えました！家族で挑んだしまなみ海道サイクリング",
+      "source": "ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RUjBabGxOVDY2THExaFdkcHhHb2pBSHJEUDVvMjlqVHVyZ3hvZXdZbEhEaVlaMkRGWVNMNzhoV0xyTG9Ub3RYQ1RnWFhnT2RSUjRxakdrYkdWMkhaV3hLbERteVlRc1BZbWszTVlaTHRDWEd0ME1N0gF3QVVfeXFMTlFSMFpsbE5UNjZMcTFoV2RweEdvakFIckRQNW8yOWpUdXJneG9ld1lsSERpWVoyREZZU0w3OGhXTHJMb1RvdFhDVGdYWGdPZFJSNHFqR2tiR1YySFpXeEtsRG15WVFzUFltazNNWVpMdENYR3QwTU0?oc=5",
+      "publishedAt": "2026-12-31 12:29",
+      "timestamp": 1798687740
     },
     {
       "id": "bicycle_d3dfb4db",
@@ -565,6 +574,24 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEhqUUZJRGdqUGhLYmFCUG5QbzdUVnlycDNZRUY0QjRXZzJsc2lEQy1oZUo5U3lXUkdJWGtUQWRJU3M1elNUcTRlUWV2YnFzd2Zta0Q0NkdrWkxuOExBUER5N3hXcVpUaGJ0bkNYSC1fM1NMV1NPVmpibHFLbDlzbkNZYUg2WnVzZHdaVzFR?oc=5",
       "publishedAt": "2026-12-29 11:26",
       "timestamp": 1798511167
+    },
+    {
+      "id": "bicycle_8d865502",
+      "category": "bicycle",
+      "title": "【夏休みの過ごし方】9/19出発 しまなみ海道サイクリングチャレンジ",
+      "source": "山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3RUx4QjJnb0xjbnlFd1ZKUHROMmJNTGJCZjBuQlF3aTZQUkhoOTg5OTVqSXVpWmF4NUVfcG1aYjFSeUExbkdjdTQwaVlHdTNCazhzMi1mTXViWDFxUnBoSE5mdThxV3c?oc=5",
+      "publishedAt": "2026-12-27 17:00",
+      "timestamp": 1798358400
+    },
+    {
+      "id": "bicycle_6c79b834",
+      "category": "bicycle",
+      "title": "サイクリング漫画「ろんぐらいだぁすとーりーず！」とのコラボデザイン支援型自動販売機を新たに設置！",
+      "source": "PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96TkhldlZzN3VIOFNBTWJBQ1hXaVMyR3NxWjV5RHZveVpUSXRMS05XR3IwbW03RFpyS1ZWQVNpM0pUV0gyR1U0T2lqal9hQ1gwRHFNbEhxQVBIbXJzSEVMY1RQTW42QW5wMk93?oc=5",
+      "publishedAt": "2026-12-21 04:27",
+      "timestamp": 1797794876
     },
     {
       "id": "bicycle_c6820889",
@@ -601,33 +628,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IZ1o5MnpWRVJmQjBzeTAySXlvNHpaWjIzLU1tX1phZEkzZk9pNGRBM0txM3Z5MHhmWGYyTm9aYmRIUjE5VmJKWFdDeExocURVeW5ocDM2LV8?oc=5",
       "publishedAt": "2026-12-02 15:32",
       "timestamp": 1796193179
-    },
-    {
-      "id": "bicycle_9328f459",
-      "category": "bicycle",
-      "title": "編集部員が見どころを紹介「高速道路を自転車が占拠!? しまなみ海道のイベントに参加してきた」【サイクルスポーツ2027年1月号】｜サイクルスポーツがお届けするスポーツ自転車総合情報サイト",
-      "source": "サイクルスポーツ.jp",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBraDZ6emhjRkdMU1BiZ2N3dnhxVDE3dm11UFJidmRMaWRUQy15M1gwSjdzX3V5TUlqdmVNbTZ5UXJ0Ym9qc2JUVlNJcUZ0cjQyQ3I3aWdveGlUZw?oc=5",
-      "publishedAt": "2026-11-30 17:00",
-      "timestamp": 1796025600
-    },
-    {
-      "id": "bicycle_af10784f",
-      "category": "bicycle",
-      "title": "愛媛県知事に聞く「しまなみ海道」から「Velo-city 2027 Ehime」への軌跡 自ら走って自転車新文化を推進",
-      "source": "サイクルスポーツ.jp",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12MDZNVFZ5Rm8yTENnVDdQMERyWjh5SjQ1aXNCVzlMLTl5cnFrZlg4RTc4VmloNDdHTllSN1RMS2t2QWpmSEtkTEVDUmFaYUx0c2stTjBDS3lSdw?oc=5",
-      "publishedAt": "2026-11-27 17:00",
-      "timestamp": 1795766400
-    },
-    {
-      "id": "bicycle_e6620bd6",
-      "category": "bicycle",
-      "title": "横浜の6歳男児、父と自転車でしまなみ海道走破 地域の応援支えに70キロ",
-      "source": "今治経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BT3hnSWQwaGItNHgtN2lhT2R2RmhwV3ZqWGpxMm9zeTBoTzhhNUhWUnVERm44MUttOGR1QnpFSG05MzNRWXBvMUpFRXVKd1JTWmc?oc=5",
-      "publishedAt": "2026-11-24 17:00",
-      "timestamp": 1795507200
     },
     {
       "id": "anime_21778d2c",
@@ -675,6 +675,15 @@
       "timestamp": 1727593200
     },
     {
+      "id": "anime_1995a5a7",
+      "category": "anime",
+      "title": "尾道市出身の声優細谷佳正さん、アストラム車内放送でマナー啓発",
+      "source": "中国新聞デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ndmtGSDg2WS1VVDJWRXhJWXFQY1NRak9OeHV0R1E5SExVVGp0WWhISFpIbDVVOVI2SHoxX3JLeHJfXzBOVnpMenU0eVJZSTZ2OUNNaHpxcVhQQQ?oc=5",
+      "publishedAt": "2024-09-03 16:00",
+      "timestamp": 1725346800
+    },
+    {
       "id": "anime_5335b76d",
       "category": "anime",
       "title": "「この世界の片隅に」聖地巡ろう 呉市で5月17日イベント",
@@ -693,13 +702,13 @@
       "timestamp": 1712732400
     },
     {
-      "id": "anime_f04f960b",
-      "category": "anime",
-      "title": "尾道がロケ地！映画「高野豆腐店の春」麻生久美子×藤竜也 ほのぼの親子の日常描く",
-      "source": "広島ニュース 食べタインジャー",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CajdBTFphVTlLSnE0Tnp3Q19EUXVzeVBRZzk2aG5YM3hMOEZETUJ1c2JkakN2MjVLWmF1SGJSaXhXNnBNNG9kVTB6Y1NrSTQ0R1l6d1hsX1VRd2hENFhiSGpGZ1NPQ2pK?oc=5",
-      "publishedAt": "2023-09-08 16:00",
-      "timestamp": 1694156400
+      "id": "movie_e3d6aece",
+      "category": "movie",
+      "title": "【リーガロイヤルホテル広島×つばめ交通】話題の映画ロケ地巡りも！「高級車プライベートツアー」と「おこもりステイ」で思い出づくりを。卒業旅行プラン『豪華×優雅な卒たび』を販売",
+      "source": "PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wdmNBSC03TmtQenAyaDlyMWpXSGY0RF9vRWEtS1VwS0cyRUx0ZDF6RUhsWGRtbURWR3l0R1ZUMV8tbzY2cWJnV1JnMWFsc3BSYlhBX1B3Mk9Pck5CQzc4NWFlNUpEbjFxTG5B?oc=5",
+      "publishedAt": "2026-12-24 11:49",
+      "timestamp": 1798080582
     },
     {
       "id": "movie_6f22ebca",
@@ -761,15 +770,6 @@
       "title": "映画『ドライブ・マイ・カー』劇中歌がスペシャル・ライブで蘇る！！「ドライブ・マイ・カー」の音楽を製作した、石橋英子がスペシャル編成で12月18日(月)、19日(火)にロケ地の広島で再現ライブを行います。各日・全椅子席の300席限定。",
       "source": "SPACE SHOWER MUSIC",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CZFdaOWIyZDQ1dlNSZmJzb2dDUjZmdExnRGU1YVJTWm8tUTJzQWVxaVF2U0t1bVhmSnFCNmFwcFBuYnRjTFloUWNMSkpYYXcwblFlWVBPTQ?oc=5",
-      "publishedAt": "2023-11-02 16:00",
-      "timestamp": 1698908400
-    },
-    {
-      "id": "movie_dc4844cf",
-      "category": "movie",
-      "title": "石橋英子、ジム・オルークらと「ドライブ・マイ・カー」楽曲を映画撮影地の広島で披露",
-      "source": "ナタリー",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBtSFhlTTAwRWFJalkwTWl2X2JGNG9VdVZVY0NTQ3FCcUpIX3cxSF9tcjRpbnM1Q0lDR0NQaTNtbXBLYXdueEJFT3FuRWY?oc=5",
       "publishedAt": "2023-11-02 16:00",
       "timestamp": 1698908400
     }
