@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 05:53 JST",
+  "updatedAt": "2027-01-02 05:53 JST",
   "categories": [
     {
       "id": "hiroshima",
@@ -54,13 +54,22 @@
   ],
   "items": [
     {
-      "id": "hiroshima_d26dd39e",
+      "id": "hiroshima_fb36f220",
       "category": "hiroshima",
-      "title": "【広島 蔦屋書店】MAMBO POP-UP | イベント | 広島T-SITE",
+      "title": "古着 POPUP | イベント | 広島T-SITE",
       "source": "蔦屋書店ポータル",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBncV9aajNlcDJvSHRtNS1ZZ2hLeUxiNS1qcE05Vmh1TE92Z1FfR09VSjB2V1BfdkhhTmc5YWhiNzI3ZEdjYjEzODc1T0ZRRkxkOWkxR1lUcWVWX3o4UWRrRm9PRUg1anA2bjBPb19YODlwWEs4ZThFdA?oc=5",
-      "publishedAt": "2027-01-01 00:27",
-      "timestamp": 1798730846
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jeW9sU0gtb213cUdfdHFtXzI4YUN3SWQwZExCdHAtUllaZmFOcWNKemJmTU95bDllZXNnTDVFUWdaQ04xWU9QZkZKa2tTN21XNHFUYS1sMTlBZi1XT1ZFUFE1LVMzYjAzbDYyN0xOVkY5Q3l6aWc?oc=5",
+      "publishedAt": "2027-01-01 08:28",
+      "timestamp": 1798759715
+    },
+    {
+      "id": "hiroshima_4a678e13",
+      "category": "hiroshima",
+      "title": "【2027年】宮島食べ歩きグルメ15選＆マップ！表参道商店街の牡蠣・あなご・もみじ饅頭",
+      "source": "Funliday",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54T0hwWFhNMVNrYktNaEk1VmZrRS1nQWNTRDR3dmFfNVZXS2VuZ015QjdBSEN1Nk1KZGg5VEZuU0lDbWNlUGg1ci16TThuUk14RUZzbEJSWlk?oc=5",
+      "publishedAt": "2027-01-01 05:57",
+      "timestamp": 1798750626
     },
     {
       "id": "hiroshima_95224e8e",
@@ -81,15 +90,6 @@
       "timestamp": 1798686933
     },
     {
-      "id": "hiroshima_b4f6eaa1",
-      "category": "hiroshima",
-      "title": "広島駅と街を巡る「ひろしまオーバルフェス」、3月20・21日開催 背広散歩やデニムの自転車イベントも",
-      "source": "ツーリズムメディアサービス",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8wd3RVUGhfNXNtMzFrRFR5NFZneWktRV90aEUxQ25icTRJdnFLZ2IxdUg3UlBTZjZ0bVR3S0tlRkJMS3VJZUJid1Fn?oc=5",
-      "publishedAt": "2026-12-31 08:21",
-      "timestamp": 1798672907
-    },
-    {
       "id": "hiroshima_79aa0405",
       "category": "hiroshima",
       "title": "【広島】2027年1月1日～3日｜お正月開催の無料イベント7選 新春グルメ祭＆演奏も！",
@@ -97,15 +97,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qVlZaeVlIakxyVVJfWHhKanZjaW1LTmxOMzlza1RaTWgyN241TGp1V2QxLVFsU1piVnZPN19zdEREcmd2a3NIRFhFYVNaSlBUMXc?oc=5",
       "publishedAt": "2026-12-31 06:31",
       "timestamp": 1798666314
-    },
-    {
-      "id": "hiroshima_4a678e13",
-      "category": "hiroshima",
-      "title": "【2027年】宮島食べ歩きグルメ15選＆マップ！表参道商店街の牡蠣・あなご・もみじ饅頭",
-      "source": "Funliday",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54T0hwWFhNMVNrYktNaEk1VmZrRS1nQWNTRDR3dmFfNVZXS2VuZ015QjdBSEN1Nk1KZGg5VEZuU0lDbWNlUGg1ci16TThuUk14RUZzbEJSWlk?oc=5",
-      "publishedAt": "2026-12-31 00:28",
-      "timestamp": 1798644507
     },
     {
       "id": "hiroshima_0858ef51",
@@ -126,13 +117,22 @@
       "timestamp": 1798624893
     },
     {
+      "id": "hiroshima_66a81881",
+      "category": "hiroshima",
+      "title": "アパホテル〈広島駅前通〉建設状況 2026年12月｜広島駅前のホテル開発",
+      "source": "AND BUILD HIROSHIMA",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yOWZoWndkWUVrOXFWZ3ByUVZhekhPdTB2MjJFNUZpNXMzVWV1SG51MXVWUDBvNkVlY1ZUWVpDdjV0Q3ZEMzlGdU50M2pWQ01qeFRXeHRWR3pjQQ?oc=5",
+      "publishedAt": "2026-12-30 18:05",
+      "timestamp": 1798621552
+    },
+    {
       "id": "iwakuni_8ad3d3e4",
       "category": "iwakuni",
       "title": "画像2 / 23＞生家や通った学校、好物だったスイーツまで！作家・宇野千代の故郷・山口県岩国でゆかりの地を巡る旅へ",
       "source": "ウォーカープラス",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wdm1fQ3pmR0J1M1lENnFaTXB2NlpDZVpqdU04SzVtWkRrSl9TNUVhOWJFTWRSMkttNzlkY0NSR0N0UVd2MlA2aUZUX0pQLXJoamhLaWtIRGhmM0wwUlhKN0FlTDBPNHVtMUotWDJ3?oc=5",
-      "publishedAt": "2026-12-31 22:00",
-      "timestamp": 1798722030
+      "publishedAt": "2027-01-01 18:10",
+      "timestamp": 1798794613
     },
     {
       "id": "iwakuni_e055b43b",
@@ -142,6 +142,15 @@
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fbHZMeXBiR0w5T1QyWmh1MjhDOHQ0TVpucjdkVDljUnpJTVNJRkZpT3l2UWdtQXJPMWpVQjVfbVFCRUNtNG5V?oc=5",
       "publishedAt": "2026-12-31 18:39",
       "timestamp": 1798709956
+    },
+    {
+      "id": "iwakuni_e91666e8",
+      "category": "iwakuni",
+      "title": "岩国空港の便名一覧｜国内線のフライトナンバー・就航機材",
+      "source": "FlyTeam",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Vc2lrdW14Tks0MTRuTTl0eUlrU3BINXFNZ2xYT0o0Qmk4VmxMSnBiZFkxVnJYd3pXb0tuQWhJRjl0eTEtZHFtU3RWenY4d010OVNYYTBJMHowRHdIOXR2dHgyZU1udm83cmFRd0l6SWFPbmRTd29kN0JtcU1hdw?oc=5",
+      "publishedAt": "2026-12-31 17:39",
+      "timestamp": 1798706346
     },
     {
       "id": "iwakuni_1c3ef0ed",
@@ -162,11 +171,11 @@
       "timestamp": 1798508336
     },
     {
-      "id": "iwakuni_8361a49f",
+      "id": "iwakuni_6f5d760f",
       "category": "iwakuni",
-      "title": "航空自衛隊 Mitsubishi F-15J Eagle 22-8811 岩国空港 航空フォト | by totsu19さん 撮影2017年05月05日",
+      "title": "航空自衛隊 Kawasaki C-1 58-1011 岩国空港 航空フォト | by totsu19さん 撮影2017年05月05日",
       "source": "FlyTeam",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1YNk5xRWlIQWdqdmNmb0ZIUWVCRU1kT29DSVVBbzlkUkhzdmFiVU1wSWpQaURRWm51NXpTWFMzMHhaLVA2cjlB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JTXI2anhWTTBLRzR0Z09VRXhMcWRpOG1rVFdjTXJKTi1IcGkzWkhMZnlianVBbGNQM25vZTFhVzZRSnlGeVRB?oc=5",
       "publishedAt": "2026-12-29 00:50",
       "timestamp": 1798473037
     },
@@ -189,22 +198,58 @@
       "timestamp": 1798446000
     },
     {
-      "id": "iwakuni_4e021dbb",
-      "category": "iwakuni",
-      "title": "山口デスティネーションキャンペーン（山口DC）開催中！ - 山口県周南市",
-      "source": "山口県周南市",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54UWRFSDcybmlITmRVb054UGxYWjFBc2w3ci1jaHZRR3QycC1KQ1MxWnNoMEZ4czlscUhUWW5CRnBhcm1IMDA5T1dnSVpHYS1vNFZfckFoUF9qZVVzYjBUUWVn?oc=5",
-      "publishedAt": "2026-12-28 17:00",
-      "timestamp": 1798444800
+      "id": "shimane_9fcaf0f2",
+      "category": "shimane",
+      "title": "劇場版公開で「VIVANT」熱、まだまだアツい！ 島根・鳥取のロケ地で盛り上げ策が続々 冬季の観光振興に期待",
+      "source": "まいどなニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KRjJWemNNSWdJTDAzLUNlV0xQTktjdks4U2E0TTNHaEk2aEtleVZvc2FOOTYtX0ZkNjBGbF9lSkU0eU9UeGdhckNGSUl2Z2pX?oc=5",
+      "publishedAt": "2027-01-01 19:30",
+      "timestamp": 1798799400
     },
     {
-      "id": "shimane_dbabd6ac",
+      "id": "shimane_e220e017",
       "category": "shimane",
-      "title": "\" on X: \"10月 10日 東京都〜島根県サンライズ出雲 11日 島根県東部 12日 島根県出雲\"",
-      "source": "Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBwTmJnejZGWTdKcWVDeEJsN0hBbGpTc0Y5b3lZVzM3ZkpaZi1mQ2ZjdjFqQTQ3NHhOTklZ?oc=5",
-      "publishedAt": "2026-12-31 21:22",
-      "timestamp": 1798719752
+      "title": "強い風と雪に見舞われた元日 出雲大社では朝早くから多くの人が初詣 島根県出雲市",
+      "source": "ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRVZZN1NFVnJ3dFpqMzJlQlJpb3NaY2YyZWhDV3lYbHJxSS0zcjY2dS1Pc1NLUUl6Y3dKV2swUE5KSU9IZGxsLTdhaUpJbjFVZ2lJRXpmTzFmajdpQnU0cDR1VTRURjBuNG1CRmpobGdTOVJORjFhOWVma25WOXVKMVk2QdIBiAFBVV95cUxOTDNvV0pRd3FjTG9fTVhoX09RUVZESmFSR2FuTS0yYk81djU0amstZGFiY3JDODJqel9yMjgzMDV4RThYb05KUG1sMkVXc3hxa0VIbWl4NS1zMGZ1U3NVMWhpT1hXWDJSa1FvcVdoYTROSGZnd1ZhN1F5enRWWDBVTHphYW41M1pL?oc=5",
+      "publishedAt": "2027-01-01 18:28",
+      "timestamp": 1798795680
+    },
+    {
+      "id": "shimane_9bdbe7af",
+      "category": "shimane",
+      "title": "【元日寒波】出雲空港 午前の便を中心に欠航や遅れ 島根県",
+      "source": "ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMG9oSVVoRmdDU2xlVGhtaGlaby14ekJCUk9ZbF9QaWxINEVMY0FCN3F0NE92aDJXLXB5cFBUU1hJZFBuQ2xJQkU3T2ZMNE40cUZHeHRFRVZLZklrM0F4a2ZFUlRsN0E0X1lMZDVvNHpacVFrc2lUSDExYzFzRDY0XzJMMUo0SDdZWEQ4azNIczY1N0NURXfSAYgBQVVfeXFMTnlmVEl3QlZ0ZklYcnFmOHkxTHFOVTFVRzBlYVZxc1hucWxQOEw2QU9jb2hHbGpBdEM0VXRXV1Q4VV80UFZFUW1HZkJfdEpEWlNqdWxxdHJOU09pbEh2NFRmWkl2c3hLemhhaDhac3h3NjIzVGduMzRxLThJWkRXVUlWU0RVRHJXNA?oc=5",
+      "publishedAt": "2027-01-01 18:21",
+      "timestamp": 1798795260
+    },
+    {
+      "id": "shimane_9bf8548d",
+      "category": "shimane",
+      "title": "【降雪情報まとめ】1月1日 島根・鳥取の交通情報 高速バスで運休、JRで山陰線や因美線で一部運転見合わせや取りやめ（31日16:10時点）",
+      "source": "山陰中央新報デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vb1hHWnNXWDJBVWwwWjIxdXBpOU54XzBIM3ppdm1WajMxeUVCcnB6RWx6RE1YNjlKZERzNWJXYzBYeU55Q0pSdHQ3NGNuTUV1SHFLSExQRlBaZzA?oc=5",
+      "publishedAt": "2027-01-01 12:16",
+      "timestamp": 1798773415
+    },
+    {
+      "id": "shimane_4172d66d",
+      "category": "shimane",
+      "title": "【波浪警報】島根県・松江市、浜田市、出雲市などに発表 06:06時点（TBS NEWS DIG Powered by JNN）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ES2V4RkZ2S3lETEl1dEY0bzJScDlpVnVCeE9jX0Nqc3FqSkJlcjBCRHBJV3NTcFhhOEQwdXJ5eXptWkpJU0oxb1Etd0hhUVVPUXhkTW90Tm13R1VLTmNOdVZLWHZSajVxZWFkUlpzX1pIaWFoVnNrczVndFVLUXc?oc=5",
+      "publishedAt": "2027-01-01 06:08",
+      "timestamp": 1798751294
+    },
+    {
+      "id": "shimane_7f339218",
+      "category": "shimane",
+      "title": "【波浪警報】島根県・松江市、浜田市、出雲市などに発表 06:06時点",
+      "source": "TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rMnd0ZUpLOUUzR3VBNEFjVml5WC15U2lzSGdjLUs2cUNjd1JERENqYWVFN1RZSUhOZlJ5U1M1TXB4bXlkT0VIOTdkb0g1bGpqRXYwV0M1SQ?oc=5",
+      "publishedAt": "2027-01-01 06:06",
+      "timestamp": 1798751160
     },
     {
       "id": "shimane_c5d15560",
@@ -216,58 +261,31 @@
       "timestamp": 1798687980
     },
     {
-      "id": "shimane_e8ba9d3e",
-      "category": "shimane",
-      "title": "JR西日本在来線の帰省ラッシュがピーク 松江駅も帰省客や観光客で混雑 島根県松江市（2026年12月30日掲載）",
-      "source": "日テレNEWS NNN",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ1lNRnJiUzRmX3d1dVZsaTZlV0d0T29JZTVhdjZKWG85MTNZTFozcWc3QlpYNlE0OUQzaWN4amRqdTdUMUFncGtYajd5cjJqck9pRmZDWENtNmNxMlh2dG15SXVyTGxwS1ZqNEJ6M3lraGF5WGNyLXMtalJHczhDWlM2dmRVSFk?oc=5",
-      "publishedAt": "2026-12-30 17:53",
-      "timestamp": 1798620782
-    },
-    {
-      "id": "shimane_4a8634e7",
-      "category": "shimane",
-      "title": "パトカーが無車検容疑車両を発見 運転手に職務質問すると…男から酒の臭い 無免許・酒気帯び運転で無職の男を現行犯逮捕 島根県出雲市（BSS山陰放送）",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XSi1raFNkNFRoaTJqX0pOSzlOQ2NzWHczSWJBUzVveGYtdENoeXR4a3ZLSTVUQzRkVVZCVTJoY3FFQ1JrbnJ2dHZ1QVRHMXBuMXlFYlhEZVl5N2Q1TzZEZFZiU0VzZWJ2QW5VSkh4OEQ1SXhXN0NNU3RGVjdtSEE?oc=5",
-      "publishedAt": "2026-12-30 11:00",
-      "timestamp": 1798596034
-    },
-    {
       "id": "shimane_e342c9c9",
       "category": "shimane",
       "title": "島根・出雲、日本海を望む断崖のホテル「IZUMO HOTEL THE CLIFF」が「Luxury Japan Award 2027」ホテル部門 Best10に選出",
       "source": "山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85WmpzRlJhTFZPeG44RnJhM29LckJhMkNnZS1HU2RJUUNyS2w2QUs1WklEeFVCMEtIUFhSYlV5M191NGlWV1RwUmVoZVAzWElRNUlwQVNzRFVhWnRKNFBZcGg2THhSV21XVjVjSkpwMFRNOEdlWEVHcl9Jbw?oc=5",
-      "publishedAt": "2026-12-30 10:48",
-      "timestamp": 1798595320
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YdWd5WjFudmpDbGZRSjNoU2dFUDE5b0hqNmN0YUJRUVh5T0F2bF80clB0eXlWLU1hRXZuYjhGSlpFU3Fic0VIcEQ5NnJ0cWJJQVE?oc=5",
+      "publishedAt": "2026-12-31 02:06",
+      "timestamp": 1798650416
     },
     {
-      "id": "shimane_c17999ce",
-      "category": "shimane",
-      "title": "島根県が「美肌温泉旅」を発表 美又温泉と石見の冬の美食を提案 | 黃信維（コウ・シンイ） | ニュース",
-      "source": "風傳媒日本語版",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uTThEVjFKbTM3aHJaejAzYTk2aUJmbDZTd0NsNk5Rb25ublRPd3ZNSlZZWlhYa2EzMG9sWGx3NXcwdjV3ZGFXYkc1SUxkajZC?oc=5",
-      "publishedAt": "2026-12-29 21:11",
-      "timestamp": 1798546260
+      "id": "history_a992bab9",
+      "category": "history",
+      "title": "2027年進化する広島の街はどう変わる?エディオンピースウイング・広島駅「ミナモア」など再開発相次ぐ街のその後 広島一の高さとなる事業用タワーを中心に、広島城三の丸歴史館や新興ホテルが相次いで開発（RCC中国放送）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pWkZKd082N085UVVwMnVoTnNTenB4TkRWNXlxZ1p6ZmYyTzBIR21OWU4ydEs5STBEVE5zYWVRS1FPZmd1YjBzODc3M0VkZ1Y4djgxeGJQM0lGd09qSDh0V3RLZFJseVNlUkdMUGpHVTd3bzM5WC1zMnpMWGI1cnc?oc=5",
+      "publishedAt": "2027-01-01 20:34",
+      "timestamp": 1798803252
     },
     {
-      "id": "shimane_3968c399",
-      "category": "shimane",
-      "title": "藤井フミヤスペシャル7 神々が集まる 島根県 出雲 スサノヲとヤマタノヲロチの謎",
-      "source": "TVer",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kaDY2VGFDOHNyVHFvZDVQd0VjXy1jXzJLU3ZXcmE1VTBxRUFUdWExZlVsU1NWTUl1dG5xd2NhYkJYLTdKTlEyeDhlbw?oc=5",
-      "publishedAt": "2026-12-29 18:00",
-      "timestamp": 1798534840
-    },
-    {
-      "id": "shimane_56a42965",
-      "category": "shimane",
-      "title": "年末年始、どこ行こう？島根県のお出かけイベントまとめ【2026-2027】",
-      "source": "日刊Lazuda",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01LVRsR1hmWGVDaXdXSmg5a1JObDlvNkw5ckxMZUxSMFhzZm16MDhfZGwxWEdMTVFFTVNiX1JzaWMyc2p2VFZMR1VOR2hSaU95VEs4?oc=5",
-      "publishedAt": "2026-12-29 09:35",
-      "timestamp": 1798504556
+      "id": "history_f6420623",
+      "category": "history",
+      "title": "画像4 / 8＞【史上初】広島城天守のプロジェクションマッピングが12月18日から開催！別名「鯉城」にちなんだライトアップが楽しめる",
+      "source": "ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnWl9remU0c3NjNDQtM3ZseTJGOHZBLXJJLXdQSnl0eWs1S3pQMFNRQ3VWT1hORW44dm81b3ZhMloyMFdqYlJLTUJOQ1l6SHliTmpLUnVDUkd5Sk9fTDk5Q0RDdGRzamJaSDdZQlV3?oc=5",
+      "publishedAt": "2027-01-01 18:58",
+      "timestamp": 1798797490
     },
     {
       "id": "history_49a3b05b",
@@ -279,15 +297,6 @@
       "timestamp": 1798703534
     },
     {
-      "id": "history_112c45a9",
-      "category": "history",
-      "title": "開館200日前！広島城三の丸歴史館 シンボルマークおよびロゴ決定！",
-      "source": "山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12dDI0Q3RiRzNSXzVQbVhheU9RcVp5SnlwbmhlekdnUmMyWEQ5WG9hUVNqb09DbnQtQW8xRGxaamFTMXFYQWtDVHpnUTVIeDNZZUxPWFp5aHJDV1kzVG1RMUxsY0R2SHc?oc=5",
-      "publishedAt": "2026-12-31 13:28",
-      "timestamp": 1798691324
-    },
-    {
       "id": "history_bbee5d5b",
       "category": "history",
       "title": "武将茶人・上田宗箇の「武将印」が広島城に初登場。上田宗箇流 初監修のカフェ「SOKO CAFE」にて限定販売",
@@ -295,15 +304,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOa1pXazBVbEtuU3VkaG40RUYtZ2ZsekFoTDdpREF3TmhpN1RSejVOQ1dURXVZSW1NX0c0Szk1MmNvTW5aUHJmb0lKVDdkcGJkOEJoY0hEYU1mZUhVVFkzTUhLUVdkVDA?oc=5",
       "publishedAt": "2026-12-31 05:06",
       "timestamp": 1798661212
-    },
-    {
-      "id": "history_72339e57",
-      "category": "history",
-      "title": "画像2 / 8＞【史上初】広島城天守のプロジェクションマッピングが12月18日から開催！別名「鯉城」にちなんだライトアップが楽しめる",
-      "source": "ウォーカープラス",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2UEVZTjBoLWp5Z21lYUlXTzR0NlpKS0hiS2pYdnhVNDVlSkNyR3pHSjMzLXRremRBbzdrTWlSSTN0dHZrdVRFMTQ5SmIxOXBXUUZKMHhLdzRvalFadDhVbGNKTTFHTTRVRVZKSFhn?oc=5",
-      "publishedAt": "2026-12-30 15:40",
-      "timestamp": 1798612853
     },
     {
       "id": "history_f81a74c2",
@@ -315,6 +315,15 @@
       "timestamp": 1798599372
     },
     {
+      "id": "history_112c45a9",
+      "category": "history",
+      "title": "開館200日前！広島城三の丸歴史館 シンボルマークおよびロゴ決定！",
+      "source": "山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzZUk4M2ZSdWl5THB4NlUtTUVZd1Ayc1ozYTNKTE54Wl9TbGJ1akdONmpwWTdacTk1Y3IzOC00cE9Yd0U5WThKdFN0MHN2WkFBMGZ4a1cxNmdPV25xcHRRM2ctZnZqZ2VmWHVsQ3ZVYw?oc=5",
+      "publishedAt": "2026-12-30 10:48",
+      "timestamp": 1798595326
+    },
+    {
       "id": "history_9cb4da9d",
       "category": "history",
       "title": "画像 | 大阪城でも姫路城でも熊本城でもない…｢秀吉時代の貴重な天守｣が400年後の今も残る\"国宝の城2つ\"",
@@ -322,15 +331,6 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84cHY3UENYVVZzMkdBNllucnVuUkNzOFJEaU92ZmxxRG04N3FZZ2ItckZCODhfM1llVVBtY0FkTjk1bVFNQXN0eUlWazNwSTRMcl9mQg?oc=5",
       "publishedAt": "2026-12-29 16:48",
       "timestamp": 1798530503
-    },
-    {
-      "id": "history_18a5928b",
-      "category": "history",
-      "title": "一旗プロデュース「広島城 宵めぐり 2026」を12月18日から2027年1月11日まで広島市で開催。史上初・広島城天守のプロジェクションマッピングと広島城を光で彩る期間限定ナイトタイムイベント。",
-      "source": "山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCbWQ5TmpGZXFjb2NyTTBTSWw5TXY2dnZCX0F5TERyQ3hac2dac1NNc3hNN2NNUVhFZHNuYkV6dUNtcmRXYUlxZmFyOFBHY21YallvY3lPTGZLcmJn?oc=5",
-      "publishedAt": "2026-12-29 05:54",
-      "timestamp": 1798491254
     },
     {
       "id": "history_7dedf2d5",
@@ -342,6 +342,15 @@
       "timestamp": 1798358400
     },
     {
+      "id": "gourmet_4a678e13",
+      "category": "gourmet",
+      "title": "【2027年】宮島食べ歩きグルメ15選＆マップ！表参道商店街の牡蠣・あなご・もみじ饅頭",
+      "source": "Funliday",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54T0hwWFhNMVNrYktNaEk1VmZrRS1nQWNTRDR3dmFfNVZXS2VuZ015QjdBSEN1Nk1KZGg5VEZuU0lDbWNlUGg1ci16TThuUk14RUZzbEJSWlk?oc=5",
+      "publishedAt": "2027-01-01 05:57",
+      "timestamp": 1798750626
+    },
+    {
       "id": "gourmet_63458192",
       "category": "gourmet",
       "title": "【広島・下祇園】パリッと香ばしい麺×たっぷりネギ！地元で愛される名店「三幸焼」『お好み焼 三幸』",
@@ -351,15 +360,6 @@
       "timestamp": 1798714645
     },
     {
-      "id": "gourmet_0cbfb55e",
-      "category": "gourmet",
-      "title": "広島中華そばの人気老舗フランチャイズ店全4店食べ歩き！",
-      "source": "ライブドアニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jcFBwTGZQR0hRUDgtMUo3VGNrenJrNGV2OXlLdlFHRjN4QjZKYXRBMWxEaXh1SUQ0LWFRUWlIQ0IySnZ1MWFVWHdUNVFxcTR1eHlrdUFWTGxqc2dBdnBv?oc=5",
-      "publishedAt": "2026-12-31 13:36",
-      "timestamp": 1798691819
-    },
-    {
       "id": "gourmet_79aa0405",
       "category": "gourmet",
       "title": "【広島】2027年1月1日～3日｜お正月開催の無料イベント7選 新春グルメ祭＆演奏も！",
@@ -367,15 +367,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qVlZaeVlIakxyVVJfWHhKanZjaW1LTmxOMzlza1RaTWgyN241TGp1V2QxLVFsU1piVnZPN19zdEREcmd2a3NIRFhFYVNaSlBUMXc?oc=5",
       "publishedAt": "2026-12-31 06:31",
       "timestamp": 1798666314
-    },
-    {
-      "id": "gourmet_4a678e13",
-      "category": "gourmet",
-      "title": "【2027年】宮島食べ歩きグルメ15選＆マップ！表参道商店街の牡蠣・あなご・もみじ饅頭",
-      "source": "Funliday",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54T0hwWFhNMVNrYktNaEk1VmZrRS1nQWNTRDR3dmFfNVZXS2VuZ015QjdBSEN1Nk1KZGg5VEZuU0lDbWNlUGg1ci16TThuUk14RUZzbEJSWlk?oc=5",
-      "publishedAt": "2026-12-31 00:28",
-      "timestamp": 1798644507
     },
     {
       "id": "gourmet_3de618e5",
@@ -412,6 +403,15 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wdURJZ0FNWWRfaFJQdzRhQmxudGhGbnRRNEJYZkVtNVo1RGxGbFZZRmtBaE1iT1pNdDVkampSaTlEQjdxSzRDSU5laW9TN0h2bGQ0blBFNXcwUHdvTkE?oc=5",
       "publishedAt": "2026-12-28 21:18",
       "timestamp": 1798460328
+    },
+    {
+      "id": "gourmet_b0995a9c",
+      "category": "gourmet",
+      "title": "広島グルメ】創業66年の老舗出雲そば店「大黒屋」で味わう名物三色割子そばと絶品のどぐろで一人飲み",
+      "source": "ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPdTFXUWYzejR1WGJ3OGhOd3I2Z3VoVk1rY25CRllGbnRMRFFxU21rclB5YWRjMDhmV0ctOWhpMFhwTV9JZXhsaE4yQkRmT3BFbG1DanlDZDF2TnAxUlE?oc=5",
+      "publishedAt": "2026-12-27 20:16",
+      "timestamp": 1798370170
     },
     {
       "id": "onsen_9e599df4",
@@ -459,6 +459,15 @@
       "timestamp": 1786690800
     },
     {
+      "id": "onsen_88668338",
+      "category": "onsen",
+      "title": "JR広島駅手荷物サービス「Crosta広島」が移転リニューアル！",
+      "source": "PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hNGpjaC1DWUpETzVRb3l0MnJxY0REUnJBVEZjQTdnZjFSSlJJVUpZNDVLU3dKX3B6U19wV01hNE5TTnlnRk9QTkhreTlrNjdxWlZ4YWdnVUpwdWF4WWRCSHN5VnktZEV4QVhj?oc=5",
+      "publishedAt": "2026-06-29 16:00",
+      "timestamp": 1782716400
+    },
+    {
       "id": "onsen_07caf4a4",
       "category": "onsen",
       "title": "【雨の広島】雨の日こそ行きたい！広島のおすすめスポット13選",
@@ -477,13 +486,22 @@
       "timestamp": 1779778800
     },
     {
-      "id": "onsen_b5aa4597",
-      "category": "onsen",
-      "title": "星野リゾート【界 宮島】は2026年7月開業、温泉ブランドとして広島に石風呂を復活！",
-      "source": "広島ニュース 食べタインジャー",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJSzZGTTVWbTMwaUlDNWFWZndZZzE2U1dFc09SMG5BRFdZcGwtS2FQdW1UUEZsakRvTDNFYm5XTXNyMlpuOU1sX2xnTVk3NXdHS2hKdmxfaEVjOWh0anJpZEZ6eXZnVFNTbGcw?oc=5",
-      "publishedAt": "2026-04-22 16:00",
-      "timestamp": 1776841200
+      "id": "shrine_bb448cb3",
+      "category": "shrine",
+      "title": "2026年最後の夜をどう過ごす？広島で新年を迎える年越しイベント8選",
+      "source": "旅やか広島",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5UZVBCSWZidXRKNHR2QmVnSTBXMzJGVUN3VWIxc09UQ1ZHd3ExZ3dIbW9LUHdCR1h3RDVfejZQNW1sN1dPU1N1Uw?oc=5",
+      "publishedAt": "2026-12-30 19:01",
+      "timestamp": 1798624893
+    },
+    {
+      "id": "shrine_79089eda",
+      "category": "shrine",
+      "title": "尾道水道が朝日に染まる！元日はロープウェイで千光寺山の初日の出へ",
+      "source": "旅やか広島",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1vaHhhd0RQbm9qRzZKWHJ5ZXdScUFzQUsyUGlhZ1JxUGJUNlQwU1JUQ1FoeVBCeU9SZW9TR1BHeWEyWFFaRF9sMQ?oc=5",
+      "publishedAt": "2026-12-23 17:00",
+      "timestamp": 1798012800
     },
     {
       "id": "shrine_476bfaeb",
@@ -531,31 +549,13 @@
       "timestamp": 1793779200
     },
     {
-      "id": "shrine_907a3dd7",
+      "id": "shrine_2f1a1c0a",
       "category": "shrine",
-      "title": "【10/17】尾道市で「第21回 尾道灯りまつり」開催。ぼんぼりが照らす秋の夜のそぞろ歩きを楽しもう",
-      "source": "ひろしまリード",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAySnNLUGhlUzh0enprR01kVVQtRWswVEJYemNjbVBmaExLX3U1c2p2ZjgwUzN0LWFJeTZSZTVkYl9YVWVVR0tFc29BOUpxNUtMcGc?oc=5",
-      "publishedAt": "2026-10-06 16:00",
-      "timestamp": 1791270000
-    },
-    {
-      "id": "shrine_d46639bd",
-      "category": "shrine",
-      "title": "尾道・西國寺 仁王門の大わら草履、13年ぶりの掛け替え──藁1トンを市民173人の手で編み、11月21日に奉納。クラウドファンディングは目標100万円を達成",
-      "source": "valuepress",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzbVk5emdDLXZHQ3RfdERybjhjV1dTQUpYRXdvSXNDekUzc1RTTEZMcDJSY1d6cVhSLTVxZmVJVkFYVFFxRFlac2FkU1Fud2N6M1l3NldhcW5hM2c?oc=5",
-      "publishedAt": "2026-09-30 16:00",
-      "timestamp": 1790751600
-    },
-    {
-      "id": "shrine_e8435d28",
-      "category": "shrine",
-      "title": "【広島】尾道さんぽ旅のモデルコース！眺望抜群の坂道エリアを満喫しよう！",
-      "source": "まっぷるウェブ",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOSm50YVJoNzNOTG5zVUN3bm1xZ0t3M2w1WlVycDUwdkNCVDJCTzE2OG9jbzFhQWpCalR2bmdxVXJFdnU5YURvWUZ5UHFHQUJi?oc=5",
-      "publishedAt": "2026-08-19 16:00",
-      "timestamp": 1787122800
+      "title": "【広島県尾道市観光】「未来心の丘」と「瀬戸田サンセットビーチ」が感動的すぎた..【しなまみ海道/尾道生口島】",
+      "source": "ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5TDdCUm4zdWNiOTQ3N1hCd256RHRGc2JXS3Y1VkxvODBQa2pLblBHeGZ1eElNcEU5MEJheVM1dkJreFBRQjloX0xFbXJMRUp3TWRUZ0pQTmt3Vy04b29N?oc=5",
+      "publishedAt": "2026-11-04 17:00",
+      "timestamp": 1793779200
     },
     {
       "id": "bicycle_e3546997",
@@ -675,15 +675,6 @@
       "timestamp": 1727593200
     },
     {
-      "id": "anime_1995a5a7",
-      "category": "anime",
-      "title": "尾道市出身の声優細谷佳正さん、アストラム車内放送でマナー啓発",
-      "source": "中国新聞デジタル",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ndmtGSDg2WS1VVDJWRXhJWXFQY1NRak9OeHV0R1E5SExVVGp0WWhISFpIbDVVOVI2SHoxX3JLeHJfXzBOVnpMenU0eVJZSTZ2OUNNaHpxcVhQQQ?oc=5",
-      "publishedAt": "2024-09-03 16:00",
-      "timestamp": 1725346800
-    },
-    {
       "id": "anime_5335b76d",
       "category": "anime",
       "title": "「この世界の片隅に」聖地巡ろう 呉市で5月17日イベント",
@@ -700,6 +691,15 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sUG5vMm1EZUZaS3VhZ2Zjdm9DdENjSnFneEZVY0t0TTJwS1lFYzVaV3ItN3piTEl1TnVORXJkMG4xeUxJaVFkcFlPd0Y1QUhWbTZnQXJ1b2s2aFUzUVNKMVRwb2RoQQ?oc=5",
       "publishedAt": "2024-04-10 16:00",
       "timestamp": 1712732400
+    },
+    {
+      "id": "anime_f04f960b",
+      "category": "anime",
+      "title": "尾道がロケ地！映画「高野豆腐店の春」麻生久美子×藤竜也 ほのぼの親子の日常描く",
+      "source": "広島ニュース 食べタインジャー",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CajdBTFphVTlLSnE0Tnp3Q19EUXVzeVBRZzk2aG5YM3hMOEZETUJ1c2JkakN2MjVLWmF1SGJSaXhXNnBNNG9kVTB6Y1NrSTQ0R1l6d1hsX1VRd2hENFhiSGpGZ1NPQ2pK?oc=5",
+      "publishedAt": "2023-09-08 16:00",
+      "timestamp": 1694156400
     },
     {
       "id": "movie_e3d6aece",
